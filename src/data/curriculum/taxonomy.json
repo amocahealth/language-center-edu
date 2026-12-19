@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "Luxury Hospitality Academy Curriculum Taxonomy",
+  "version": "1.0.0",
+  "standard": "Forbes Travel Guide 5-Star Hospitality Benchmark",
+  "divisions": [
+    {
+      "id": "rooms-division",
+      "name": "Rooms Division",
+      "vietnameseName": "Khối Lưu Trú & Phòng Khách",
+      "description": "Front of house reception, discreet arrivals, suite butler valeting, and residential housekeeping precision.",
+      "departments": [
+        "Front Office",
+        "Butler Service",
+        "Housekeeping & Engineering"
+      ]
+    },
+    {
+      "id": "guest-experience-and-relations",
+      "name": "Guest Experience & Relations",
+      "vietnameseName": "Khối Trải Nghiệm Khách Hàng & Quan Hệ Yếu Nhân",
+      "description": "Haute concierge curation, destination insider privileges, and high-stakes service recovery de-escalation.",
+      "departments": [
+        "Concierge",
+        "Guest Relations"
+      ]
+    },
+    {
+      "id": "food-and-beverage",
+      "name": "Food & Beverage Division",
+      "vietnameseName": "Khối Ẩm Thực & Nhà Hàng Cao Cấp",
+      "description": "Michelin-starred dining room choreography, Grand Cru sommelier pairing, and allergen discretion.",
+      "departments": [
+        "Food & Beverage"
+      ]
+    },
+    {
+      "id": "wellness-and-recreation",
+      "name": "Wellness & Recreation",
+      "vietnameseName": "Khối Trị Liệu Spa & Thể Thao Nghỉ Dưỡng",
+      "description": "Holistic spa rituals, onsen hydrotherapy consultation, and PGA championship golf links coordination.",
+      "departments": [
+        "Wellness & Spa",
+        "Recreation & Golf"
+      ]
+    },
+    {
+      "id": "commercial-and-events",
+      "name": "Commercial & Diplomatic MICE",
+      "vietnameseName": "Khối Sự Kiện Ngoại Giao & Hội Nghị Đỉnh Cao",
+      "description": "State protocol precedence, simultaneous interpretation rigging, and synchronized gala banqueting.",
+      "departments": [
+        "MICE & Events"
+      ]
+    }
+  ],
+  "competencyLevels": [
+    {
+      "id": "essential-5-star",
+      "name": "Essential 5-Star",
+      "vietnameseName": "Nền Tảng 5 Sao Chuẩn Mực",
+      "description": "Graceful honorifics, active listening, unhurried cadence, and elimination of transactional slang."
+    },
+    {
+      "id": "ultra-luxury-bespoke",
+      "name": "Ultra-Luxury Bespoke",
+      "vietnameseName": "Cá Nhân Hóa Đẳng Cấp Thượng Lưu",
+      "description": "Sensory storytelling, curating impossible access, and anticipating unstated emotional needs."
+    },
+    {
+      "id": "mastery-crisis-recovery",
+      "name": "Mastery Crisis & Recovery",
+      "vietnameseName": "Bậc Thầy Khủng Hoảng & Ngoại Giao",
+      "description": "L.A.S.T. recovery framework, non-defensive composure, and turning service failures into loyal brand advocates."
+    }
+  ],
+  "coreSkillTaxonomies": [
+    {
+      "id": "honorifics-and-decorum",
+      "name": "Honorifics & Decorum",
+      "vietnameseName": "Xưng Hô Tôn Kính & Phong Thái Hoàng Gia",
+      "category": "Interpersonal Etiquette"
+    },
+    {
+      "id": "discretion-and-security",
+      "name": "Discretion & Confidentiality",
+      "vietnameseName": "Bảo Mật Yếu Nhân & Sự Kín Đáo",
+      "category": "Diplomatic Protocols"
+    },
+    {
+      "id": "sensory-storytelling",
+      "name": "Sensory Storytelling",
+      "vietnameseName": "Nghệ Thuật Kể Chuyện Cảm Quan",
+      "category": "F&B and Curated Experiences"
+    },
+    {
+      "id": "service-recovery-last",
+      "name": "L.A.S.T. Crisis De-escalation",
+      "vietnameseName": "Giải Pháp Khủng Hoảng L.A.S.T.",
+      "category": "Crisis Resolution"
+    },
+    {
+      "id": "technical-agronomy-and-wellness",
+      "name": "Technical Agronomy & Wellness Lexicon",
+      "vietnameseName": "Thuật Ngữ Kỹ Thuật Golf & Spa Trị Liệu",
+      "category": "Domain Specialization"
+    }
+  ],
+  "forbesStandards": [
+    {
+      "code": "FS-01",
+      "title": "Immediate Reverent Greeting",
+      "description": "Guest is acknowledged within 30 seconds with genuine eye contact, dignified warmth, and personalized honorific."
+    },
+    {
+      "code": "FS-02",
+      "title": "Anticipatory & Bespoke Curation",
+      "description": "Staff identifies and fulfills unstated preferences before the guest verbalizes them."
+    },
+    {
+      "code": "FS-03",
+      "title": "Total Ownership of Dissatisfaction",
+      "description": "Staff accepts unconditional responsibility without deflection, excuses, or bureaucratic friction."
+    },
+    {
+      "code": "FS-04",
+      "title": "Flawless Technical Articulation",
+      "description": "Staff speaks with clear, unhurried cadence, accurate IPA pronunciation, and zero conversational filler."
+    }
+  ]
+}

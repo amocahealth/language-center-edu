@@ -1,0 +1,149 @@
+{
+  "id": "module-13-specialty-cafe-gastronomy",
+  "number": 13,
+  "title": "Specialty Café, Artisan Barista & Palace Salon de Thé",
+  "titleFr": "Café de Spécialité, Art du Barista & Salon de Thé de Palace",
+  "titleVi": "Nghệ Thuật Specialty Café, Barista & Trà Chiều Pâtisserie Pháp",
+  "subtitle": "Single-origin coffee storytelling, plant-milk mastery, Vietnamese heritage brews, and French patisserie service",
+  "subtitleFr": "Récit des cafés pure origine, maîtrise des laits végétaux, cafés patrimoniaux du Vietnam et haute pâtisserie",
+  "subtitleVi": "Thuyết minh hạt cà phê đặc sản, pha chế sữa hạt chuẩn vị, cà phê di sản Việt Nam và nghi thức bánh ngọt Pháp",
+  "department": "Food & Beverage",
+  "contactHours": 3,
+  "iconName": "Utensils",
+  "taxonomy": {
+    "division": "Food & Beverage Division",
+    "competencyLevel": "Essential 5-Star",
+    "skills": [
+      "Specialty Coffee Storytelling",
+      "Barista Calibration",
+      "Afternoon Tea Protocol",
+      "Patisserie Pairing"
+    ],
+    "forbesStandards": [
+      "FS-01",
+      "FS-02",
+      "FS-04"
+    ],
+    "tags": [
+      "Cafe",
+      "Barista",
+      "Patisserie",
+      "Afternoon Tea",
+      "Gastronomy"
+    ]
+  },
+  "description": "Elevate daily café and tea lounge encounters to five-star artistry. Master single-origin terroir storytelling, espresso and V60 extraction dialogues, Vietnamese egg and salted cream coffee rituals, allergen-safe plant-milk customization, and royal three-tier afternoon tea service.",
+  "descriptionFr": "Sublimez le service du café et du salon de thé au rang d'art de vivre cinq étoiles. Maîtrisez la présentation des terroirs, les extractions V60 et espresso, les cafés emblématiques du Vietnam et le rituel de la haute pâtisserie.",
+  "descriptionVi": "Nâng tầm trải nghiệm quán Café và Phòng Trà Chiều lên chuẩn mực nghệ thuật 5 sao. Làm chủ kỹ năng kể chuyện vùng trồng cà phê đơn vùng, tư vấn pha chế V60 & Espresso, giới thiệu cà phê trứng/muối di sản Việt Nam và phục vụ tháp bánh ngọt Pháp.",
+  "objectives": [
+    "Guide guests through single-origin roast profiles, processing methods (washed, natural, honey), and brewing ratios.",
+    "Present Vietnamese heritage coffees (Cà Phê Phin, Hanoi Egg Coffee, Hue Salted Cream Coffee) with cultural pride and tasting etiquette.",
+    "Customize plant-based and decaffeinated beverages safely without cross-contamination.",
+    "Orchestrate French Viennoiserie, Haute Pâtisserie, and three-tier Afternoon High Tea service."
+  ],
+  "objectivesFr": [
+    "Guider les convives à travers les profils de torréfaction, les procédés de récolte et les méthodes d'extraction douce.",
+    "Présenter les cafés patrimoniaux vietnamiens avec élégance culturelle et conseils de dégustation.",
+    "Personnaliser les boissons végétales et décaféinées avec une rigueur allergène absolue.",
+    "Orchestrer le service de la viennoiserie pur beurre AOP, des entremets et de l'Afternoon Tea."
+  ],
+  "objectivesVi": [
+    "Tư vấn chuyên sâu về mức độ rang, phương pháp sơ chế hạt cà phê và tỷ lệ chiết xuất thủ công.",
+    "Giới thiệu tinh hoa cà phê phin, cà phê trứng Hà Nội và cà phê muối Huế bằng ngôn từ sang trọng.",
+    "Cá nhân hóa thức uống sữa hạt thực vật và decaf an toàn tuyệt đối cho khách dị ứng lactose.",
+    "Điều phối nghi thức phục vụ bánh nướng ngàn lớp Viennoiserie, bánh Entremets và Trà Chiều 3 tầng."
+  ],
+  "vocabulary": [
+    {
+      "id": "v13-1",
+      "luxuryPhrase": "Our washed Cau Dat Bourbon Arabica reveals delicate jasmine aromatics and bergamot clarity when brewed gently via V60 pour-over.",
+      "luxuryPhraseFr": "Notre Arabica Bourbon lavé de Cầu Đất dévoile de délicates notes de jasmin et une vivacité de bergamote lorsqu'il est infusé en V60.",
+      "luxuryPhraseVi": "Dòng Arabica Bourbon Cầu Đất sơ chế ướt của chúng tôi bung tỏa hương hoa nhài thanh nhã và sắc thái cam bergamot trong trẻo khi chiết xuất thủ công qua phễu V60.",
+      "casualToAvoid": "This local filter coffee smells pretty nice and tastes slightly sour.",
+      "casualToAvoidFr": "Ce café filtre local sent bon et il est un peu acide.",
+      "casualToAvoidVi": "Cà phê giấy lọc địa phương này thơm phết và uống hơi chua chua.",
+      "phoneticIpa": "/ˈaʊər wɒʃt ˈbʊə.bən əˈræb.ɪ.kə rɪˈviːlz ˈdel.ɪ.kət ˈdʒæz.mɪn ˌær.əˈmæt.ɪks/",
+      "phoneticIpaFr": "/nɔtʁ a.ʁa.bi.ka buʁ.bɔ̃ la.ve de.vwal də de.li.kat nɔt də ʒas.mɛ̃/",
+      "department": "Food & Beverage",
+      "contextUsage": "Guiding a specialty coffee enthusiast at the artisan brew bar.",
+      "explanation": "Replaces negative-sounding words like 'sour' with refined sensory descriptors like 'bergamot brightness' and 'floral clarity'.",
+      "explanationFr": "Remplace le terme péjoratif 'acide' par un vocabulaire sensoriel noble ('vivacité d'agrumes', 'clarté florale').",
+      "explanationVi": "Thay thế từ 'chua' dễ gây hiểu lầm bằng thuật ngữ cảm quan thanh lịch như 'vị thanh sáng của cam bergamot' và 'hương hoa trong trẻo'."
+    },
+    {
+      "id": "v13-2",
+      "luxuryPhrase": "We steam our organic barista oat milk in a dedicated dairy-free pitcher at sixty degrees for a naturally sweet, velvety microfoam.",
+      "luxuryPhraseFr": "Nous émulsionnons notre lait d'avoine bio dans un pichet dédié sans lactose à soixante degrés pour obtenir une micro-mousse veloutée.",
+      "luxuryPhraseVi": "Chúng tôi đánh nóng sữa yến mạch hữu cơ trong ca chuyên biệt không dính sữa bò ở chuẩn 60 độ để tạo lớp bọt vi mịn ngọt thanh tự nhiên.",
+      "casualToAvoid": "Sure, I'll make your latte with oat milk and try not to burn it.",
+      "casualToAvoidFr": "D'accord, je vous mets du lait d'avoine sans trop le chauffer.",
+      "casualToAvoidVi": "Vâng, để em pha sữa yến mạch cho, em sẽ chú ý không đun cháy sữa.",
+      "phoneticIpa": "/wiː stiːm ˈaʊər ɔːˈɡæn.ɪk bəˈriː.stə əʊt mɪlk ɪn ə ˈded.ɪ.keɪ.tɪd ˈpɪtʃ.ər/",
+      "phoneticIpaFr": "/nu.z‿e.myl.sjɔ.nɔ̃ nɔtʁ lɛ d‿a.vwan bjo dɑ̃.z‿œ̃ pi.ʃɛ de.dje/",
+      "department": "Food & Beverage",
+      "contextUsage": "Reassuring a lactose-intolerant or vegan café patron.",
+      "explanation": "Highlights both allergen safety (dedicated pitcher) and technical barista craftsmanship (60°C microfoam).",
+      "explanationFr": "Rassure immédiatement le client sur l'hygiène allergène tout en soulignant la maîtrise technique du barista.",
+      "explanationVi": "Mang lại sự an tâm tuyệt đối về an toàn dị ứng chéo đồng thời khẳng định tay nghề kiểm soát nhiệt độ chuẩn Barista."
+    },
+    {
+      "id": "v13-3",
+      "luxuryPhrase": "Our Chef Pâtissier pairs this dark Tien Giang cacao entremet with a syrupy double ristretto and a glass of chilled mineral water.",
+      "luxuryPhraseFr": "Notre Chef Pâtissier associe cet entremet au cacao grand cru de Tiền Giang à un double ristretto sirupeux accompagné d'un verre d'eau fraîche.",
+      "luxuryPhraseVi": "Bếp trưởng Bánh của chúng tôi kết hợp tuyệt phẩm bánh entremet cacao Tiền Giang cùng tách ristretto đúp sánh đậm và một ly nước khoáng mát tráng miệng.",
+      "casualToAvoid": "This chocolate cake goes well with a strong small coffee.",
+      "casualToAvoidFr": "Ce gâteau au chocolat va bien avec un petit café fort.",
+      "casualToAvoidVi": "Bánh sô-cô-la này ăn hợp với ly cà phê nhỏ pha đặc lắm.",
+      "phoneticIpa": "/ˈaʊər ʃef pəˈtɪs.i.eɪ peəz ðɪs dɑːk kəˈkaʊ ˈɒn.trə.meɪ wɪð ə ˈsɪr.ə.pi rɪˈstret.əʊ/",
+      "phoneticIpaFr": "/nɔtʁ ʃɛf pa.ti.sje a.sɔ.si sɛ.t‿ɑ̃.tʁə.mɛ o ka.ka.o ɡʁɑ̃ kʁy/",
+      "department": "Food & Beverage",
+      "contextUsage": "Afternoon Salon de Thé and post-dinner dessert café pairing.",
+      "explanation": "Showcases local single-origin cacao provenance alongside classic European espresso pairing etiquette.",
+      "explanationFr": "Met en valeur le terroir cacaoyer vietnamien tout en respectant le protocole européen du verre d'eau d'accompagnement.",
+      "explanationVi": "Tôn vinh nguồn cacao đơn vùng Việt Nam song hành cùng chuẩn mực phục vụ espresso kèm ly nước lọc thanh vị của châu Âu."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-13-1",
+      "title": "Artisanal Viennoiserie & Pour-Over Presentation",
+      "titleFr": "Présentation des Viennoiseries AOP & Café Filtre Manuel",
+      "titleVi": "Thuyết Minh Bánh Ngàn Lớp Pháp & Cà Phê Thủ Công",
+      "targetPhrase": "Allow me to pair your Chemex single-origin Arabica with a warm laminated croissant crafted from cultured Normandy butter.",
+      "targetPhraseFr": "Permettez-moi d'accompagner votre Arabica pure origine en Chemex d'un croissant feuilleté tiède au beurre fermenté de Normandie.",
+      "phoneticIpa": "/əˈlaʊ miː tuː peər jɔːr ˈkem.eks ˈsɪŋ.ɡəl ˈɒr.ɪ.dʒɪn əˈræb.ɪ.kə wɪð ə wɔːm ˈkrwæs.ɒ̃/",
+      "phoneticIpaFr": "/pɛʁ.mɛ.te mwa d‿a.kɔ̃.pa.ɲe vɔtʁ a.ʁa.bi.ka pyʁ ɔ.ʁi.ʒin d‿œ̃ kʁwa.sɑ̃ fœj.te tjɛd/",
+      "department": "Food & Beverage",
+      "context": "Morning breakfast lounge and luxury café terrace service.",
+      "difficulty": "Essential",
+      "audioTip": "Pronounce 'croissant' with a soft nasal ending (/ˈkrwæs.ɒ̃/) and glide smoothly over 'single-origin'.",
+      "audioTipFr": "Articulez délicatement 'feuilleté' (/fœj.te/) avec une intonation chaleureuse et gourmande.",
+      "audioTipVi": "Phát âm mềm mại âm mũi cuối của từ 'croissant' và giữ nhịp giọng ấm áp, gợi mở hương vị buổi sáng."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-13-1",
+      "title": "The Over-Extracted Espresso & Severe Dairy Allergy at the Salon de Thé",
+      "department": "Food & Beverage",
+      "difficulty": "High Stakes Recovery",
+      "guestName": "Monsieur Henri Delacroix",
+      "guestTitle": "Parisian Gastronomic Critic & Specialty Coffee Collector",
+      "guestPersona": "Discerning palate, severely allergic to dairy proteins, immediately notices if an espresso shot ran too hot or bitter.",
+      "initialMood": "Disappointed by a bitter espresso shot and anxious about dairy cross-contamination in his partner's pastry.",
+      "situationContext": "At the palace Salon de Thé, Monsieur Delacroix takes one sip of his espresso and sets it down, noting harsh astringency, while asking if the mille-feuille touches dairy-free trays.",
+      "guestInitialMessage": "Excuse me—this Ethiopian espresso tastes noticeably over-extracted and scorched, losing all its floral acidity. Furthermore, my wife has a strict dairy allergy; can you guarantee how your oat cortado and sorbet are prepared?",
+      "learningObjectives": [
+        "Acknowledge the guest's refined palate graciously and immediately pull a fresh calibrated shot.",
+        "Detail strict dairy-free sanitization protocols (dedicated steam wand purge, separate oat pitcher, pastry chef allergen station).",
+        "Offer a complimentary single-origin pour-over tasting or dairy-free artisanal sorbet."
+      ],
+      "recommendedVocabulary": [
+        "Your palate is remarkably precise",
+        "Allow our Head Barista to recalibrate and pull a fresh shot immediately",
+        "Dedicated dairy-free pitcher and sanitized steam wand",
+        "Prepared in our isolated allergen-safe pastry station"
+      ]
+    }
+  ]
+}

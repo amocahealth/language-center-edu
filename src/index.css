@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --color-editorial-canvas: #F5F2ED;
+  --color-editorial-card: #E8E4DB;
+  --color-editorial-ink: #1A1A1A;
+  --color-editorial-gold: #A68966;
+}
+
+body {
+  background-color: #F5F2ED;
+  color: #1A1A1A;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Editorial selection & scrollbar */
+::selection {
+  background-color: #A68966;
+  color: #F5F2ED;
+}

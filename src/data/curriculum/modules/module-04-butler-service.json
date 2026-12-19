@@ -1,0 +1,132 @@
+{
+  "id": "module-4-butler",
+  "number": 4,
+  "title": "Royal Butler Service & Valet Precision",
+  "subtitle": "Unpacking choreography, wardrobe valeting, and in-suite ceremonial rituals",
+  "department": "Butler Service",
+  "contactHours": 3,
+  "iconName": "Sparkles",
+  "taxonomy": {
+    "division": "Rooms Division",
+    "competencyLevel": "Ultra-Luxury Bespoke",
+    "skills": [
+      "In-Suite Etiquette",
+      "Garment Valeting",
+      "Anticipatory Service",
+      "Ceremonial Precision"
+    ],
+    "forbesStandards": [
+      "FS-01",
+      "FS-02",
+      "FS-04"
+    ],
+    "tags": [
+      "Butler",
+      "Valet",
+      "Royal Suite",
+      "Wardrobe"
+    ]
+  },
+  "description": "Adopt the impeccable decorum of a Royal Household Butler. Learn the subtle art of entering private residences, executing delicate wardrobe pressing, coordinating private dinners, and maintaining total invisible presence.",
+  "objectives": [
+    "Execute silent suite entries and graceful departures adhering to royal household protocol.",
+    "Offer bespoke wardrobe valeting, steamer services, and tissue paper garment wrapping.",
+    "Anticipate diurnal rhythm transitions (drawing evening baths, placing fresh cut orchids, curtain drawdowns).",
+    "Communicate with utmost discretion, never speaking unless addressed or announcing service."
+  ],
+  "vocabulary": [
+    {
+      "id": "v4-1",
+      "luxuryPhrase": "Allow me to draw your evening bath with Himalayan mineral salts and fresh damask rose petals at eight o'clock.",
+      "casualToAvoid": "Do you want me to fill the tub for you later?",
+      "phoneticIpa": "/əˈlaʊ miː tuː drɔː jɔːr ˈiːvnɪŋ bæθ/",
+      "department": "Butler Service",
+      "contextUsage": "Proposing evening turndown preparation for Suite VIPs.",
+      "explanation": "Elevates personal hygiene into a sensory relaxation ceremony.",
+      "luxuryPhraseFr": "Puis-je avoir l'honneur de défroisser votre robe de gala et de cirer vos souliers pour la réception de ce soir ?",
+      "luxuryPhraseVi": "Tôi có thể xin phép được ủi hơi nước chiếc đầm dạ hội và đánh bóng đôi giày của Quý bà cho buổi tiệc tối nay không?",
+      "casualToAvoidFr": "Vous voulez que je repasse vos vêtements ?",
+      "casualToAvoidVi": "Có cần tôi ủi đồ giúp không?",
+      "phoneticIpaFr": "/pɥi.ʒ‿a.vwaʁ l‿ɔ.nœʁ də de.fʁwa.se vɔtʁ ʁɔb də ɡa.la/",
+      "explanationFr": "Élève une corvée domestique en une préparation cérémonieuse des apparitions publiques de l'hôte.",
+      "explanationVi": "Biến việc giặt ủi thành sự chuẩn bị chỉn chu, tôn vinh diện mạo trước công chúng của khách VIP."
+    },
+    {
+      "id": "v4-2",
+      "luxuryPhrase": "I have taken the liberty of hand-pressing your black-tie tuxedo for tonight's Gala reception.",
+      "casualToAvoid": "I ironed your suit so it's ready in the closet.",
+      "phoneticIpa": "/aɪ hæv ˈteɪkən ðə ˈlɪbərti ɒv hænd ˈprɛsɪŋ jɔːr blæk taɪ tʌkˈsiːdoʊ/",
+      "department": "Butler Service",
+      "contextUsage": "Presenting prepared evening attire.",
+      "explanation": "Highlights artisanal hand craftsmanship and personal ownership of the guest's presentation.",
+      "luxuryPhraseFr": "Votre thé Earl Grey aux pointes blanches a infusé précisément quatre minutes, accompagné de ses scones tièdes.",
+      "luxuryPhraseVi": "Trà Earl Grey búp trắng của Ngài đã được hãm chuẩn xác 4 phút, dùng kèm bánh scone nóng hổi vừa ra lò.",
+      "casualToAvoidFr": "Voilà votre thé et le gâteau.",
+      "casualToAvoidVi": "Trà với bánh của anh đây.",
+      "phoneticIpaFr": "/vɔtʁ te œʁl ɡʁe o pwɛ̃t blɑ̃ʃ a ɛ̃.fy.ze pʁe.si.ze.mɑ̃ katʁ mi.nyt/",
+      "explanationFr": "Met en exergue la précision chirurgicale et l'attention minutieuse propre aux majordomes britanniques.",
+      "explanationVi": "Thể hiện độ chính xác tuyệt đối và sự chăm chút tỉ mỉ của phong cách quản gia Anh quốc."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-4-1",
+      "title": "Private Butler Deference",
+      "targetPhrase": "At your leisure, Sir; I shall retire to the service pantry. Please summon me via the residence iPad should you require anything whatsoever.",
+      "phoneticIpa": "/æt jɔːr ˈlɛʒər sɜːr aɪ ʃæl rɪˈtaɪər tuː ðə ˈsɜːrvɪs ˈpæntri/",
+      "department": "Butler Service",
+      "context": "Graceful departure after serving in-suite afternoon tea.",
+      "difficulty": "Essential",
+      "audioTip": "Quiet, deferential tone with gentle cadence that never rushes the guest.",
+      "titleFr": "Annonce du Service Matinal en Suite",
+      "titleVi": "Thông Báo Phục Vụ Bữa Sáng Tại Phòng",
+      "targetPhraseFr": "Bonjour Madame la Comtesse. Il est huit heures précises ; j'ai disposé votre jus d'agrumes pressé minute et le courrier sur le guéridon.",
+      "phoneticIpaFr": "/bɔ̃.ʒuʁ ma.dam la kɔ̃.tɛs il ɛ ɥi.t‿œʁ pʁe.siz ʒ‿e dis.po.ze vɔtʁ ʒy d‿a.ɡʁym/",
+      "audioTipFr": "Voix douce, veloutée et respectueuse pour un réveil en douceur sans sursaut.",
+      "audioTipVi": "Giọng nói êm ái, trầm ấm tạo cảm giác thức giấc nhẹ nhàng thư thái."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-4-1",
+      "title": "The Emergency Tuxedo Steaming Before the Royal Gala",
+      "department": "Butler Service",
+      "difficulty": "Standard VIP",
+      "guestName": "Countess Marina Von Schlosser",
+      "guestTitle": "Philanthropist & Royal Patron",
+      "guestPersona": "Agitated due to flight delay, anxious about her silk couture gown being creased 45 minutes before departure.",
+      "initialMood": "Frantic, demanding miracles on an impossible timeline.",
+      "situationContext": "The Countess has just opened her luggage to find her bespoke designer evening gown severely rumpled from international transit.",
+      "guestInitialMessage": "Butler! Look at this gown! The gala begins in less than an hour and the silk is completely crushed. Can you save this without ruining the delicate hand embroidery?",
+      "learningObjectives": [
+        "Radiate supreme calm to de-escalate the guest's anxiety.",
+        "Demonstrate expert technical knowledge of delicate textile steaming.",
+        "Commit to a precise, prompt delivery timeline (e.g., 25 minutes)."
+      ],
+      "recommendedVocabulary": [
+        "Please rest completely assured, Countess",
+        "Artisanal garment steamer",
+        "Returned in pristine condition",
+        "Allow me to pour you a chilled flute of champagne while you prepare"
+      ]
+    }
+  ],
+  "titleFr": "Service de Majordome & Protocole Privé",
+  "titleVi": "Quản Gia Hoàng Gia & Nghi Thức Phòng Tổng Thống",
+  "subtitleFr": "Garde-robe haute couture, service du thé aristocratique et discrétion invisible",
+  "subtitleVi": "Chăm sóc tủ đồ dạ tiệc, trà chiều quý tộc và sự hiện diện vô hình hoàn mỹ",
+  "descriptionFr": "Pénétrez dans les appartements privés des têtes couronnées et célébrités mondiales. Exercez l'art du déballage millimétré des bagages, le repassage à la vapeur des soieries et le service du thé cérémoniel.",
+  "descriptionVi": "Bước vào không gian riêng tư của hoàng gia và giới tinh hoa. Rèn luyện nghệ thuật sắp đặt hành lý chuẩn milimet, ủi hơi nước dạ phục lụa là và nghi thức trà chiều tinh tế.",
+  "objectivesFr": [
+    "Maîtriser le protocole d'entrée et de sortie des appartements présidentiels sans troubler l'intimité.",
+    "Proposer le défroissage vapeur et le cirage de souliers selon les règles de l'art.",
+    "Servir le thé cérémoniel et le café d'exception à température et cadence parfaites.",
+    "Garantir une présence omniprésente mais rigoureusement invisible."
+  ],
+  "objectivesVi": [
+    "Làm chủ nghi thức gõ cửa và di chuyển trong phòng tổng thống mà không làm xáo trộn không gian riêng tư.",
+    "Đề xuất dịch vụ là ủi hơi nước và chăm sóc giày da thủ công theo chuẩn hoàng gia.",
+    "Phục vụ trà chiều quý tộc với nhiệt độ, dụng cụ bạc và động tác chuẩn mực.",
+    "Duy trì phong thái 'luôn hiện diện khi cần nhưng hoàn toàn vô hình khi không gọi'."
+  ]
+}

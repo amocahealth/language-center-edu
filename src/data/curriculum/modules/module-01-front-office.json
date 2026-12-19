@@ -1,0 +1,164 @@
+{
+  "id": "module-1-front-desk",
+  "number": 1,
+  "title": "VIP Front Desk & Prestigious Welcoming",
+  "subtitle": "Creating seamless first impressions, discreet check-ins, and bespoke greetings",
+  "department": "Front Office",
+  "contactHours": 3,
+  "iconName": "KeyRound",
+  "taxonomy": {
+    "division": "Rooms Division",
+    "competencyLevel": "Essential 5-Star",
+    "skills": [
+      "VIP Reception",
+      "Discretion & Privacy",
+      "Honorifics Protocol",
+      "Suite Upgrades"
+    ],
+    "forbesStandards": [
+      "FS-01",
+      "FS-04"
+    ],
+    "tags": [
+      "Front Desk",
+      "Arrival",
+      "Check-in",
+      "Discretion"
+    ]
+  },
+  "description": "Master the gold standard of luxury hotel reception. Learn aristocratic greetings, discreet handling of high-net-worth guests, seamless suite room allocation, and the art of anticipating unstated guest needs.",
+  "objectives": [
+    "Address guests with personalized honorifics without sounding stiff or rehearsed.",
+    "Replace amateur phrasing ('Wait here', 'What's your name?') with elevated alternatives.",
+    "Conduct discreet check-in procedures honoring guest privacy and bespoke preferences.",
+    "Effectively communicate suite upgrades and private lounge privileges."
+  ],
+  "vocabulary": [
+    {
+      "id": "v1-1",
+      "luxuryPhrase": "It is our absolute privilege to welcome you back, Lord Harrington.",
+      "casualToAvoid": "Hey, welcome back! Good to see you again.",
+      "phoneticIpa": "/ɪt ɪz ˈaʊər ˈæbsəluːt ˈprɪvəlɪdʒ/",
+      "department": "Front Office",
+      "contextUsage": "Immediate greeting for returning elite loyalty / recurring guests.",
+      "explanation": "Establishes institutional reverence and personal recognition.",
+      "luxuryPhraseFr": "C'est un privilège absolu de vous accueillir de nouveau parmi nous, Lord Harrington.",
+      "luxuryPhraseVi": "Thật là một đặc ân tuyệt đối được đón tiếp Ngài trở lại với chúng tôi, Thưa Lãnh chúa Harrington.",
+      "casualToAvoidFr": "Ravi de vous revoir ! Ça fait plaisir.",
+      "casualToAvoidVi": "Chào mừng quay lại nhé! Lâu ngày không gặp.",
+      "phoneticIpaFr": "/sɛ t‿œ̃ pʁi.vi.lɛʒ ab.sɔ.ly də vu.z‿a.kœ.jiʁ də nu.vo/",
+      "explanationFr": "Établit une révérence institutionnelle et une reconnaissance immédiate de la fidélité de l'hôte.",
+      "explanationVi": "Khẳng định sự tôn kính đẳng cấp khách sạn và nhận diện lòng trung thành của khách VIP."
+    },
+    {
+      "id": "v1-2",
+      "luxuryPhrase": "May I confirm your preferred morning newspaper and wake-up beverage?",
+      "casualToAvoid": "Do you need a morning call or anything?",
+      "phoneticIpa": "/meɪ aɪ kənˈfɜːrm jɔːr prɪˈfɜːrd ˈmɔːrnɪŋ ˈnjuːzˌpeɪpər/",
+      "department": "Front Office",
+      "contextUsage": "Eliciting morning routine preferences during check-in.",
+      "explanation": "Transforms a mundane logistical detail into bespoke personalized care.",
+      "luxuryPhraseFr": "Puis-je avoir l'honneur de confirmer vos préférences de presse matinale et votre boisson au réveil ?",
+      "luxuryPhraseVi": "Tôi có thể xin phép xác nhận nhật báo ưa thích và thức uống buổi sáng của Ngài được không?",
+      "casualToAvoidFr": "Vous voulez qu'on vous réveille demain matin ?",
+      "casualToAvoidVi": "Sáng mai có cần gọi dậy không?",
+      "phoneticIpaFr": "/pɥi.ʒ‿a.vwaʁ l‿ɔ.nœʁ də kɔ̃.fiʁ.me vo pʁe.fe.ʁɑ̃s/",
+      "explanationFr": "Transforme un détail logistique ordinaire en une attention bienveillante et personnalisée.",
+      "explanationVi": "Biến một thủ tục hành chính thành dịch vụ chăm sóc cá nhân hóa đỉnh cao."
+    },
+    {
+      "id": "v1-3",
+      "luxuryPhrase": "Allow me the honor of escorting you to your suite for an in-room registration.",
+      "casualToAvoid": "Fill out this form and take the elevator on your left.",
+      "phoneticIpa": "/əˈlaʊ miː ðə ˈɒnər ɒv ɪˈskɔːrtɪŋ juː/",
+      "department": "Front Office",
+      "contextUsage": "Directly escorting VVIP / Penthouse guests past the public front desk.",
+      "explanation": "Eliminates transactional counter friction for discerning royalty and ultra-high-net-worth guests.",
+      "luxuryPhraseFr": "Permettez-moi le privilège de vous escorter directement en suite pour votre enregistrement privé.",
+      "luxuryPhraseVi": "Xin cho phép tôi được vinh hạnh hộ tống Ngài thẳng lên phòng suite để làm thủ tục riêng tư.",
+      "casualToAvoidFr": "Remplissez ce formulaire et prenez l'ascenseur sur votre gauche.",
+      "casualToAvoidVi": "Điền vào tờ này rồi bấm thang máy bên tay trái nhé.",
+      "phoneticIpaFr": "/pɛʁ.mɛ.te mwa lə pʁi.vi.lɛʒ də vu.z‿ɛs.kɔʁ.te di.ʁɛk.tə.mɑ̃ ɑ̃ sɥit/",
+      "explanationFr": "Élimine toute friction au comptoir public pour les hôtes de marque et souverains.",
+      "explanationVi": "Xóa bỏ sự phiền toái xếp hàng ở sảnh công cộng đối với khách siêu VIP."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-1-1",
+      "title": "Aristocratic Greeting Cadence",
+      "targetPhrase": "A pleasant evening, Lord Sterling; your luggage has been thoughtfully placed in the Presidential Suite.",
+      "phoneticIpa": "/ə ˈplɛzənt ˈiːvnɪŋ lɔːrd ˈstɜːrlɪŋ jɔːr ˈlʌɡɪdʒ hæz biːn ˈθɔːtfəli pleɪst/",
+      "department": "Front Office",
+      "context": "Greeting returning VIP at the private reception desk.",
+      "difficulty": "Essential",
+      "audioTip": "Smooth, descending pitch inflection with clear articulation of final consonants.",
+      "titleFr": "Cadence de Salutation Aristocratique",
+      "titleVi": "Ngữ Điệu Chào Đón Quý Tộc",
+      "targetPhraseFr": "Une agréable soirée, Lord Sterling ; vos malles ont été délicatement déposées dans la Suite Présidentielle.",
+      "phoneticIpaFr": "/yn a.ɡʁe.abl swa.ʁe lɔʁd stœʁ.liŋ vo mal ɔ̃ t‿e.te de.li.kat.mɑ̃ de.po.ze/",
+      "audioTipFr": "Ton descendant, doux et posé avec articulation claire des consonnes finales.",
+      "audioTipVi": "Ngữ điệu trầm ấm, kéo dài lịch sự ở danh xưng và nhẹ nhàng ở các phụ âm cuối."
+    },
+    {
+      "id": "drill-1-2",
+      "title": "Discreet Discretion Phrasing",
+      "targetPhrase": "Your privacy is our utmost priority; no incoming calls or visitors will be connected without your prior authorization.",
+      "phoneticIpa": "/jɔːr ˈpraɪvəsi ɪz ˈaʊər ˈʌtˌmoʊst praɪˈɒrɪti/",
+      "department": "Front Office",
+      "context": "Reassuring high-profile celebrities or diplomats during check-in.",
+      "difficulty": "Advanced",
+      "audioTip": "Soft, reassuring vocal tone with steady cadence.",
+      "titleFr": "Formulation de Discrétion Diplomatique",
+      "titleVi": "Mẫu Câu Bảo Mật Tuyệt Đối",
+      "targetPhraseFr": "Votre sérénité est notre priorité absolue ; aucun appel ni visiteur ne sera transféré sans votre accord préalable.",
+      "phoneticIpaFr": "/vɔtʁ se.ʁe.ni.te ɛ nɔtʁ pʁi.jɔ.ʁi.te ab.sɔ.ly/",
+      "audioTipFr": "Rythme mesuré et rassurant inspirant une totale confiance.",
+      "audioTipVi": "Tốc độ đều đặn, điềm tĩnh tạo cảm giác an tâm tuyệt đối cho chính khách."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-1-1",
+      "title": "Discreet VIP Arrival & Preference Elicitation",
+      "department": "Front Office",
+      "difficulty": "Standard VIP",
+      "guestName": "Lord Alistair Sterling",
+      "guestTitle": "Philanthropist & Honorary Consul",
+      "guestPersona": "Refined, cultured, values prompt service and quiet elegance. Arriving after a 12-hour flight from London.",
+      "initialMood": "Weary from travel, appreciative of calm professionalism.",
+      "situationContext": "Lord Sterling arrives unannounced 2 hours prior to official check-in time, seeking immediate sanctuary in his reserved suite.",
+      "guestInitialMessage": "Good afternoon. I believe my office contacted you regarding early arrival. It was an exceptionally tedious flight, and I should like to retire to my room directly.",
+      "learningObjectives": [
+        "Acknowledge the fatigue with genuine empathy.",
+        "Confirm early suite readiness without mentioning fees or bureaucratic policy.",
+        "Present the complimentary suite upgrade with sophisticated understatement.",
+        "Ensure his credentials and preferences remain confidential."
+      ],
+      "recommendedVocabulary": [
+        "Your discretion is our utmost priority",
+        "It is our pleasure to upgrade your stay",
+        "Private access lift",
+        "At your service 24 hours"
+      ]
+    }
+  ],
+  "titleFr": "Réception Aristocratique & Accueil de Prestige",
+  "titleVi": "Lễ Tân Thượng Hạng & Đón Tiếp VIP",
+  "subtitleFr": "Premières impressions impeccables, enregistrement discret et salutations sur mesure",
+  "subtitleVi": "Tạo ấn tượng đầu tiên hoàn mỹ, nhận phòng bảo mật và đón tiếp quý tộc",
+  "descriptionFr": "Maîtrisez les plus hauts standards de l'accueil hôtelier de luxe. Apprenez les salutations honorifiques, la discrétion absolue pour les personnalités fortunées, l'attribution gracieuse des suites et l'anticipation des besoins non formulés.",
+  "descriptionVi": "Làm chủ chuẩn mực vàng trong tiếp đón khách sạn siêu sang. Thành thục danh xưng quý tộc, phong thái bảo mật tuyệt đối cho khách VIP, nâng cấp suite tinh tế và nghệ thuật đoán trước nhu cầu.",
+  "objectivesFr": [
+    "S'adresser aux hôtes avec des titres honorifiques personnalisés avec aisance naturelle.",
+    "Remplacer les formules familières ('Attendez ici', 'C'est quoi votre nom ?') par un langage de Palace.",
+    "Mener des procédures d'enregistrement en suite dans le respect total de la confidentialité.",
+    "Présenter les surclassements en suite et privilèges des salons privés avec élégance."
+  ],
+  "objectivesVi": [
+    "Xưng hô danh xưng chuẩn mực, lịch thiệp mà tự nhiên không gượng gạo.",
+    "Xóa bỏ hoàn toàn ngôn từ bình dân ('Đợi ở đây', 'Tên là gì?') bằng đối thoại chuẩn 5 sao.",
+    "Thực hiện thủ tục nhận phòng riêng tư tại suite bảo mật tối đa cho khách VIP.",
+    "Thuyết minh khéo léo về đặc quyền nâng hạng phòng suite và quyền lợi phòng chờ thương gia."
+  ]
+}

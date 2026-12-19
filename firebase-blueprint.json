@@ -1,0 +1,606 @@
+{
+  "entities": {
+    "UserAccount": {
+      "title": "UserAccount",
+      "description": "Authenticated user identity, hospitality property affiliation, role, and account access status.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Authentication UID of the user.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified Google account email address (PII isolated to owner and admin).",
+          "minLength": 3,
+          "maxLength": 256
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Trainee or administrator display name.",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "photoUrl": {
+          "type": "string",
+          "description": "Profile avatar URL from Google account.",
+          "minLength": 0,
+          "maxLength": 1024
+        },
+        "hotelProperty": {
+          "type": "string",
+          "description": "Affiliated hotel, resort, cafe, or travel group.",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "department": {
+          "type": "string",
+          "description": "Primary hospitality division or traveler profile.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "roleTitle": {
+          "type": "string",
+          "description": "Current hospitality job title or learner role.",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "accountRole": {
+          "type": "string",
+          "description": "System authorization tier; admin is strictly reserved for amocahealth@gmail.com.",
+          "enum": ["admin", "learner"]
+        },
+        "status": {
+          "type": "string",
+          "description": "Account access status managed by the administrator.",
+          "enum": ["active", "suspended"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of initial registration."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of most recent account update."
+        },
+        "lastActiveAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of most recent session activity."
+        }
+      },
+      "required": [
+        "uid",
+        "email",
+        "displayName",
+        "photoUrl",
+        "hotelProperty",
+        "department",
+        "roleTitle",
+        "accountRole",
+        "status",
+        "createdAt",
+        "updatedAt",
+        "lastActiveAt"
+      ]
+    },
+    "LearnerProgress": {
+      "title": "LearnerProgress",
+      "description": "Cloud-synced bookmarks, completed lessons, and quiz performance summary for a learner.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name snapshot for analytics table.",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "hotelProperty": {
+          "type": "string",
+          "description": "Hotel or organization snapshot for analytics filtering.",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "department": {
+          "type": "string",
+          "description": "Department snapshot for analytics grouping.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "bookmarks": {
+          "type": "array",
+          "description": "Bounded list of saved dictionary term IDs (max 300)."
+        },
+        "completedFoundationIds": {
+          "type": "array",
+          "description": "Bounded list of completed foundation and culture lesson IDs (max 100)."
+        },
+        "completedModuleIds": {
+          "type": "array",
+          "description": "Bounded list of completed upskilling coursebook module IDs (max 100)."
+        },
+        "foundationQuizBestScore": {
+          "type": "integer",
+          "description": "Best percentage score (0-100) on the Foundation & Cultural Etiquette Quiz."
+        },
+        "coursebookQuizBestScore": {
+          "type": "integer",
+          "description": "Best percentage score (0-100) on the 5-Star Upskilling Coursebook Quiz."
+        },
+        "quizzesAttemptedCount": {
+          "type": "integer",
+          "description": "Total number of completed quiz attempts."
+        },
+        "completedLessonsCount": {
+          "type": "integer",
+          "description": "Total count of completed foundation lessons and coursebook modules."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of initial progress record."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last study sync."
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "hotelProperty",
+        "department",
+        "bookmarks",
+        "completedFoundationIds",
+        "completedModuleIds",
+        "foundationQuizBestScore",
+        "coursebookQuizBestScore",
+        "quizzesAttemptedCount",
+        "completedLessonsCount",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CustomDictionaryEntry": {
+      "title": "CustomDictionaryEntry",
+      "description": "Admin-authored trilingual hospitality and gastronomy dictionary entry.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "englishTerm": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "vietnameseTerm": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "frenchTerm": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 250
+        },
+        "phoneticIpa": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 200
+        },
+        "frenchIpa": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 200
+        },
+        "partOfSpeech": {
+          "type": "string",
+          "enum": ["noun", "verb", "adjective", "phrase", "idiom"]
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "Hotel & Front Office",
+            "Tours & Sightseeing",
+            "Dining & Gastronomy",
+            "Transit & Transportation",
+            "Cultural Heritage",
+            "VIP Guest Relations",
+            "Wellness & Luxury Spa",
+            "MICE & Events",
+            "Recreation & Marine Sports"
+          ]
+        },
+        "vietnameseExplanation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1200
+        },
+        "sampleSentenceEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "sampleSentenceFr": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 600
+        },
+        "sampleSentenceVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "luxuryHospitalityTip": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 600
+        },
+        "isEssentialFor5Star": {
+          "type": "boolean"
+        },
+        "isPublished": {
+          "type": "boolean"
+        },
+        "authorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "englishTerm",
+        "vietnameseTerm",
+        "frenchTerm",
+        "phoneticIpa",
+        "frenchIpa",
+        "partOfSpeech",
+        "category",
+        "vietnameseExplanation",
+        "sampleSentenceEn",
+        "sampleSentenceFr",
+        "sampleSentenceVi",
+        "luxuryHospitalityTip",
+        "isEssentialFor5Star",
+        "isPublished",
+        "authorUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CustomPhraseEntry": {
+      "title": "CustomPhraseEntry",
+      "description": "Admin-authored 5-star trilingual phrasebook item.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "front-desk",
+            "concierge",
+            "dining",
+            "cafe-barista",
+            "recovery",
+            "billing",
+            "housekeeping"
+          ]
+        },
+        "categoryLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "goldPhrase": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "goldPhraseFr": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "ipaFr": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 300
+        },
+        "casualToAvoid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "casualToAvoidFr": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 400
+        },
+        "vietnameseMeaning": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "contextUsage": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "etiquetteTip": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "isPublished": {
+          "type": "boolean"
+        },
+        "authorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "category",
+        "categoryLabel",
+        "goldPhrase",
+        "goldPhraseFr",
+        "ipaFr",
+        "casualToAvoid",
+        "casualToAvoidFr",
+        "vietnameseMeaning",
+        "contextUsage",
+        "etiquetteTip",
+        "isPublished",
+        "authorUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CustomLessonEntry": {
+      "title": "CustomLessonEntry",
+      "description": "Admin-authored foundation, cultural, or executive upskilling lesson.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "track": {
+          "type": "string",
+          "enum": ["worker_foundation", "traveler_culture", "upskilling_module"]
+        },
+        "department": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "titleEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "titleFr": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "titleVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "subtitleVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "corePrincipleVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "keyPhraseEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "keyPhraseFr": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "keyPhraseVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "doGuidelineVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "dontGuidelineVi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "isPublished": {
+          "type": "boolean"
+        },
+        "authorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "track",
+        "department",
+        "titleEn",
+        "titleFr",
+        "titleVi",
+        "subtitleVi",
+        "corePrincipleVi",
+        "keyPhraseEn",
+        "keyPhraseFr",
+        "keyPhraseVi",
+        "doGuidelineVi",
+        "dontGuidelineVi",
+        "isPublished",
+        "authorUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "GlobalAnnouncement": {
+      "title": "GlobalAnnouncement",
+      "description": "Academy-wide broadcast banner published by the administrator.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "tone": {
+          "type": "string",
+          "enum": ["info", "curriculum", "urgent"]
+        },
+        "targetTab": {
+          "type": "string",
+          "enum": [
+            "toc",
+            "foundation",
+            "coursebook",
+            "reader",
+            "dictionary",
+            "phrasebook",
+            "flashcards",
+            "bookmarks"
+          ]
+        },
+        "isActive": {
+          "type": "boolean"
+        },
+        "authorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "message",
+        "tone",
+        "targetTab",
+        "isActive",
+        "authorUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserAccount",
+      "description": "Private user account documents containing PII (email) and access status, isolated to owner and amocahealth@gmail.com admin."
+    },
+    "/userProgress/{userId}": {
+      "schema": "LearnerProgress",
+      "description": "Cloud-synced learner bookmarks, completed lesson IDs, and quiz performance summary."
+    },
+    "/customDictionary/{entryId}": {
+      "schema": "CustomDictionaryEntry",
+      "description": "Admin-published trilingual lexicon additions and Gastronomy/Hospitality entries."
+    },
+    "/customPhrases/{phraseId}": {
+      "schema": "CustomPhraseEntry",
+      "description": "Admin-published 5-star trilingual phrasebook additions."
+    },
+    "/customLessons/{lessonId}": {
+      "schema": "CustomLessonEntry",
+      "description": "Admin-published foundation, cultural, and upskilling lessons."
+    },
+    "/announcements/{announcementId}": {
+      "schema": "GlobalAnnouncement",
+      "description": "Academy-wide broadcast announcements curated by the administrator."
+    }
+  }
+}

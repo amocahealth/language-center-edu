@@ -1,0 +1,10 @@
+{
+  "name": "Luxury Hospitality English Trainer",
+  "description": "Professional English communication curriculum, interactive guest service role-play simulations with audio transcription, pronunciation tracking, English-Vietnamese tourism vocabulary dictionary, automated feedback, and AI performance reports for luxury hotel staff.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

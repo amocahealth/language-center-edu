@@ -1,0 +1,116 @@
+{
+  "id": "module-6-housekeeping",
+  "number": 6,
+  "title": "Discreet Suite Housekeeping & Engineering",
+  "subtitle": "Aromatherapy pillow menus, unobtrusive maintenance, and sanctuary privacy",
+  "department": "Housekeeping & Engineering",
+  "contactHours": 3,
+  "iconName": "BedDouble",
+  "taxonomy": {
+    "division": "Rooms Division",
+    "competencyLevel": "Essential 5-Star",
+    "skills": [
+      "Sleep Sanctuary Curation",
+      "Discreet Entry Protocol",
+      "Unobtrusive Maintenance",
+      "Linen Artistry"
+    ],
+    "forbesStandards": [
+      "FS-01",
+      "FS-02",
+      "FS-04"
+    ],
+    "tags": [
+      "Housekeeping",
+      "Turndown",
+      "Sleep Menu",
+      "Sanctuary"
+    ]
+  },
+  "description": "Perfect the quiet choreography of luxury room attendants and maintenance engineers. Learn to consult on bespoke pillow menus, schedule unobtrusive engineering repairs, and maintain the sacred privacy of guest suites.",
+  "objectives": [
+    "Present bespoke pillow and aromatherapy turndown menus with poetic wellness descriptors.",
+    "Perform discreet knocks, room entry clearances, and graceful retreats.",
+    "Explain technical repairs (Wi-Fi boosters, smart climate thermostats) without technical jargon.",
+    "Anticipate guest luggage placements and personalized garment foldings."
+  ],
+  "vocabulary": [
+    {
+      "id": "v6-1",
+      "luxuryPhrase": "Allow me to introduce our bespoke pillow collection, including organic buckwheat, goose down, and memory foam options.",
+      "casualToAvoid": "Here are some extra pillows if you don't like the ones on the bed.",
+      "phoneticIpa": "/əˈlaʊ miː tuː ˌɪntrəˈdjuːs ˈaʊər bɪˈspoʊk ˈpɪloʊ kəˈlɛkʃən/",
+      "department": "Housekeeping & Engineering",
+      "contextUsage": "Consulting on evening turndown preferences.",
+      "explanation": "Transforms an ordinary amenity into a bespoke wellness ritual.",
+      "luxuryPhraseFr": "Puis-je avoir le plaisir de préparer votre suite pour la nuit et d'ajuster l'aromathérapie selon votre préférence ?",
+      "luxuryPhraseVi": "Tôi có thể xin phép được chỉnh trang giường ngủ buổi tối và thắp hương tinh dầu thư giãn cho Ngài được không?",
+      "casualToAvoidFr": "C'est l'heure du ménage du soir, je peux rentrer ?",
+      "casualToAvoidVi": "Đến giờ dọn dẹp tối rồi, tôi vào được chưa?",
+      "phoneticIpaFr": "/pɥi.ʒ‿a.vwaʁ lə plɛ.ziʁ də pʁe.pa.ʁe vɔtʁ sɥit puʁ la nɥi/",
+      "explanationFr": "Présente le passage du soir comme un rituel de bien-être plutôt qu'un dérangement ménager.",
+      "explanationVi": "Biến việc dọn phòng buổi tối thành một nghi thức chăm sóc giấc ngủ dịu êm."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-6-1",
+      "title": "Respectful Suite Entry",
+      "targetPhrase": "Pardon the intrusion, Sir; engineering team to inspect the Wi-Fi booster. May we proceed, or shall we return after your meeting?",
+      "phoneticIpa": "/ˈpɑːrdən ðɪ ɪnˈtruːʒən sɜːr ˌɛndʒɪˈnɪərɪŋ tiːm tuː ɪnˈspɛkt ðə ˈwaɪfaɪ ˈbuːstər/",
+      "department": "Housekeeping & Engineering",
+      "context": "Entering while a guest is in the suite.",
+      "difficulty": "Essential",
+      "audioTip": "Soft, deferential pitch with clear diction.",
+      "titleFr": "Présentation du Menu d'Oreillers",
+      "titleVi": "Tư Vấn Thực Đơn Gối Ngủ Cao Cấp",
+      "targetPhraseFr": "Nous vous proposons ce soir notre oreiller en duvet d'oie de Pologne ou notre oreiller ergonomique en soie de mûrier.",
+      "phoneticIpaFr": "/nu vu pʁɔ.po.zɔ̃ sə swaʁ nɔtʁ ɔ.ʁɛ.je ɑ̃ dy.vɛ d‿wa də pɔ.lɔɲ u ɑ̃ swa də my.ʁje/",
+      "audioTipFr": "Voix feutrée et douce, évoquant le confort voluptueux et le sommeil réparateur.",
+      "audioTipVi": "Giọng nói êm ái gợi mở cảm giác êm ái và giấc ngủ thư thái sâu giấc."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-6-1",
+      "title": "The Sensitive Pillow & Aromatherapy Request",
+      "department": "Housekeeping & Engineering",
+      "difficulty": "Standard VIP",
+      "guestName": "Lady Vivienne Westwood-Fox",
+      "guestTitle": "Author & Wellness Connoisseur",
+      "guestPersona": "Gentle but specific, struggles with insomnia and requires hypoallergenic sleep amenities.",
+      "initialMood": "Tired and looking for compassionate support for her rest.",
+      "situationContext": "Lady Vivienne has called housekeeping at 8:00 PM asking for assistance with her sleep setup before a major book signing tomorrow.",
+      "guestInitialMessage": "Hello, housekeeping? I've had a dreadful bout of insomnia lately. The down pillows in my suite seem too firm, and the room feels devoid of calming scents. Do you have anything to assist with restful sleep?",
+      "learningObjectives": [
+        "Offer the bespoke sleep menu with soothing expertise.",
+        "Describe lavender aromatherapy and silk pillowcase options.",
+        "Promise immediate discreet delivery within 10 minutes."
+      ],
+      "recommendedVocabulary": [
+        "Bespoke sleep ritual",
+        "Hypoallergenic silk pillowcases",
+        "Organic lavender mist",
+        "Right away with our compliments"
+      ]
+    }
+  ],
+  "titleFr": "Gouvernance d'Excellence & Service de Couverture",
+  "titleVi": "Buồng Phòng Cao Cấp & Nghi Thức Dọn Giường Hoàng Gia",
+  "subtitleFr": "Inspection au millimètre, rituels olfactifs du soir et attention silencieuse",
+  "subtitleVi": "Kiểm tra phòng chuẩn milimet, liệu pháp hương thơm ban đêm và sự tận tâm tĩnh lặng",
+  "descriptionFr": "Maîtrisez la signature invisible qui fait la réputation des plus grands Palaces mondiaux. Perfectionnez l'alignement des draps en lin d'Égypte, la mise en scène du service du soir (turndown) et l'art de ranger sans déplacer les affaires intimes.",
+  "descriptionVi": "Làm chủ dấu ấn vô hình tạo nên danh tiếng các khách sạn Palace hàng đầu thế giới. Hoàn thiện kỹ thuật trải khăn trải giường Ai Cập thẳng tắp, nghi thức chỉnh trang giường ngủ buổi tối và sự tôn trọng đồ đạc của khách.",
+  "objectivesFr": [
+    "Effectuer l'inspection minutieuse d'une suite selon la grille Forbes 5-Star en 80 points.",
+    "Présenter les menus d'oreillers sur mesure et aromathérapie de nuit.",
+    "Communiquer avec bienveillance sans troubler le repos de l'hôte.",
+    "Gérer les objets oubliés avec un protocole de confidentialité absolu."
+  ],
+  "objectivesVi": [
+    "Thực hiện kiểm tra phòng ngủ theo bảng tiêu chí 80 điểm của Forbes Travel Guide.",
+    "Tư vấn thực đơn gối ngủ công thái học và tinh dầu xông phòng thư giãn.",
+    "Giao tiếp lịch thiệp, tôn trọng tối đa sự nghỉ ngơi của khách hàng.",
+    "Bảo quản tài sản bỏ quên (Lost & Found) theo quy trình niêm phong bảo mật nghiêm ngặt."
+  ]
+}

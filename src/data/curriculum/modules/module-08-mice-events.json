@@ -1,0 +1,132 @@
+{
+  "id": "module-8-mice",
+  "number": 8,
+  "title": "High-Stakes MICE & Diplomatic Banqueting",
+  "subtitle": "State protocol precedence, simultaneous interpretation rigging, and synchronized gala toasts",
+  "department": "MICE & Events",
+  "contactHours": 3,
+  "iconName": "ShieldAlert",
+  "taxonomy": {
+    "division": "Commercial & Diplomatic MICE",
+    "competencyLevel": "Advanced Diplomacy",
+    "skills": [
+      "State Protocol Order of Precedence",
+      "AV Redundancy Protocols",
+      "Synchronized Gala Service",
+      "Diplomatic Dignitary Management"
+    ],
+    "forbesStandards": [
+      "FS-01",
+      "FS-02",
+      "FS-04"
+    ],
+    "tags": [
+      "MICE",
+      "Summit",
+      "Diplomacy",
+      "Gala"
+    ]
+  },
+  "description": "Command the stage of international corporate summits, state banquets, and high-profile destination weddings. Master diplomatic seating precedence, AV redundancy assurances, and white-gloved synchronized gala service.",
+  "objectives": [
+    "Master diplomatic seating hierarchies and head-table protocol.",
+    "Communicate audiovisual contingencies with calm technical assurance.",
+    "Coordinate synchronized banquet service with minute-by-minute timeline precision.",
+    "Handle sudden VIP guest additions or dietary changes during high-pressure events."
+  ],
+  "vocabulary": [
+    {
+      "id": "v8-1",
+      "luxuryPhrase": "The presidential dais has been configured in strict adherence to State Protocol Order of Precedence.",
+      "casualToAvoid": "We put the important people at the front table like you asked.",
+      "phoneticIpa": "/ðə ˌprɛzɪˈdɛnʃəl ˈdeɪɪs hæz biːn kənˈfɪɡjərd ɪn strɪkt ədˈhɪərəns/",
+      "department": "MICE & Events",
+      "contextUsage": "Pre-conference VIP walk-through with event organizers.",
+      "explanation": "Projects institutional gravitas and international protocol mastery.",
+      "luxuryPhraseFr": "Le plan de table de ce banquet officiel a été scrupuleusement agencé conformément aux règles de préséance du Ministère des Affaires Étrangères.",
+      "luxuryPhraseVi": "Sơ đồ chỗ ngồi của tiệc chiêu đãi chính thức này đã được sắp đặt nghiêm ngặt theo đúng quy chuẩn ngoại giao của Bộ Ngoại Giao.",
+      "casualToAvoidFr": "Les invités peuvent s'asseoir où ils veulent à la table d'honneur.",
+      "casualToAvoidVi": "Khách VIP thích ngồi ghế nào ở bàn danh dự cũng được.",
+      "phoneticIpaFr": "/lə plɑ̃ də tabl də sə bɑ̃.kɛ ɔ.fi.sjɛl a e.te skʁy.py.løz.mɑ̃ a.ʒɑ̃.se/",
+      "explanationFr": "Souligne la rigueur institutionnelle et le respect du droit protocolaire des États.",
+      "explanationVi": "Khẳng định sự tôn nghiêm và tính chính xác tuyệt đối trong nghi lễ ngoại giao quốc gia."
+    },
+    {
+      "id": "v8-2",
+      "luxuryPhrase": "Our banquet captains will execute synchronized white-glove service across all thirty gala rounds.",
+      "casualToAvoid": "The waiters will bring out everyone's food at the same time.",
+      "phoneticIpa": "/ˈaʊər ˈbæŋkwɪt ˈkæptɪnz wɪl ˈɛksɪkjuːt ˈsɪŋkrənaɪzd waɪt ɡlʌv ˈsɜːrvɪs/",
+      "department": "MICE & Events",
+      "contextUsage": "Describing gala dinner choreography to wedding planners or CEOs.",
+      "explanation": "Transforms dining into theatrical, synchronized artistry.",
+      "luxuryPhraseFr": "La suite de Son Excellence est entièrement sécurisée ; les lignes de télécommunication cryptées sont désormais opérationnelles.",
+      "luxuryPhraseVi": "Khu phòng của Ngài Đại sứ đã được kiểm tra an ninh toàn diện; đường truyền liên lạc bảo mật chuyên dụng hiện đã sẵn sàng hoạt động.",
+      "casualToAvoidFr": "Le wifi fonctionne bien dans votre chambre, vous pouvez passer vos appels.",
+      "casualToAvoidVi": "Wifi trong phòng chạy tốt rồi đấy, ngài cứ gọi điện thoải mái.",
+      "phoneticIpaFr": "/la sɥit də sɔ̃.n‿ɛk.sɛ.lɑ̃s ɛ t‿ɑ̃.tjɛʁ.mɑ̃ se.ky.ʁi.ze/",
+      "explanationFr": "Rassure les délégations diplomatiques sur les standards de confidentialité stratégique.",
+      "explanationVi": "Tạo sự an tâm tuyệt đối cho phái đoàn ngoại giao về tiêu chuẩn an ninh và bảo mật."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-8-1",
+      "title": "Summit AV Redundancy Assurance",
+      "targetPhrase": "All four simultaneous translation soundproof booths have been calibrated with dual backup optical lines.",
+      "phoneticIpa": "/ɔːl fɔːr ˌsɪməlˈteɪniəs trænzˈleɪʃən ˈsaʊndpruːf buːðz hæv biːn ˈkælɪbreɪtɪd/",
+      "department": "MICE & Events",
+      "context": "Reassuring summit organizers on critical audio-visual systems.",
+      "difficulty": "Advanced",
+      "audioTip": "Crisp consonants, authoritative and composed cadence.",
+      "titleFr": "Annonce du Toast Protocolaire",
+      "titleVi": "Lời Mở Đầu Chúc Rượu Ngoại Giao",
+      "targetPhraseFr": "Excellences, Mesdames et Messieurs les Ambassadeurs, j'ai l'honneur de vous inviter à lever votre verre à la concorde et à la prospérité mutuelle de nos nations.",
+      "phoneticIpaFr": "/ɛk.sɛ.lɑ̃s me.dam z‿e me.sjø le.z‿ɑ̃.ba.sa.dœʁ ʒ‿e l‿ɔ.nœʁ də vu.z‿ɛ̃.vi.te a lə.ve vɔtʁ vɛʁ/",
+      "audioTipFr": "Voix solennelle et portée, tempo majestueux marquant la portée historique de l'événement.",
+      "audioTipVi": "Chất giọng trang nghiêm, vang sáng và đĩnh đạc mang tầm vóc sự kiện quốc tế."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-8-1",
+      "title": "The Diplomatic Seating Protocol & Urgent Toast Timing",
+      "department": "MICE & Events",
+      "difficulty": "Advanced Diplomacy",
+      "guestName": "Dame Katherine Ross",
+      "guestTitle": "Global Economic Summit Chairwoman",
+      "guestPersona": "Commanding international diplomat, coordinating 300 ministers and ambassadors.",
+      "initialMood": "High stress, reviewing the grand ballroom setup 2 hours before the opening gala.",
+      "situationContext": "Dame Katherine needs confirmation that diplomatic order of precedence has been respected for foreign trade ministers, and that the keynote champagne toast is timed to the second.",
+      "guestInitialMessage": "Director, we have three foreign trade ministers attending tonight's plenary banquet. Has the head table been arranged strictly according to diplomatic precedence, and is the synchronized toast ready?",
+      "learningObjectives": [
+        "Reassure the client on State Protocol Order of Precedence.",
+        "Describe the synchronized white-glove champagne service.",
+        "Confirm dual backup interpretation equipment."
+      ],
+      "recommendedVocabulary": [
+        "State Protocol Order of Precedence",
+        "Synchronized white-glove service",
+        "Dual backup transmitters",
+        "Calligraphy escort cards"
+      ]
+    }
+  ],
+  "titleFr": "Banquets Diplomatiques & Événements MICE d'Envergure",
+  "titleVi": "Hội Nghị Quốc Tế MICE, Tiệc Chiêu Đãi & Dạ Tiệc Ngoại Giao",
+  "subtitleFr": "Préséance diplomatique, galas ministériels et logistique millimétrée",
+  "subtitleVi": "Quy chuẩn ngoại giao, dạ tiệc cấp bộ trưởng và điều phối sự kiện chuẩn xác",
+  "descriptionFr": "Pilotez des sommets multilatéraux et des galas de prestige réunissant chefs d'État et capitaines d'industrie. Maîtrisez le protocole des drapeaux, le placement de table selon la préséance et la synchronisation audiovisuelle.",
+  "descriptionVi": "Điều phối các hội nghị thượng đỉnh đa phương và dạ tiệc quy tụ các nguyên thủ quốc gia và lãnh đạo tập đoàn. Làm chủ nghi thức quốc kỳ, sơ đồ chỗ ngồi ngoại giao và kỹ thuật điều phối âm thanh ánh sáng.",
+  "objectivesFr": [
+    "Respecter scrupuleusement l'ordre de préséance protocolaire international.",
+    "Gérer les exigences de sécurité rapprochée et des délégations officielles.",
+    "Coordonner le service simultané de banquets jusqu'à mille couverts.",
+    "Résoudre les imprévus techniques en régie avec discrétion absolue."
+  ],
+  "objectivesVi": [
+    "Tuân thủ nghiêm ngặt thứ tự ưu tiên danh xưng và chỗ ngồi theo nghi thức ngoại giao quốc tế.",
+    "Phối hợp chặt chẽ với lực lượng an ninh và đoàn tùy tùng của phái đoàn cấp cao.",
+    "Điều phối dịch vụ ra món đồng loạt cho đại tiệc lên tới cả ngàn quan khách.",
+    "Xử lý các tình huống phát sinh về âm thanh, ánh sáng một cách tĩnh lặng và chuyên nghiệp."
+  ]
+}

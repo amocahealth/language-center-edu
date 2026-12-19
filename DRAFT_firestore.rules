@@ -1,0 +1,489 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 1. Global Default-Deny Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // =========================================================
+    // Hardened Global Primitives
+    // =========================================================
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    // Exclusive Admin Gate: strictly verified amocahealth@gmail.com
+    function isAdmin() {
+      return isVerifiedUser() && request.auth.token.email == 'amocahealth@gmail.com';
+    }
+
+    // Relational Active Account Check (Master Gate for Learner Operations)
+    function isCallerActive(uid) {
+      return exists(/databases/$(database)/documents/users/$(uid))
+        && get(/databases/$(database)/documents/users/$(uid)).data.status == 'active';
+    }
+
+    function isValidBoundedStringList(arr, maxItems) {
+      return arr is list
+        && arr.size() <= maxItems
+        && (arr.size() == 0 || (arr[0] is string && arr[0].size() >= 1 && arr[0].size() <= 128));
+    }
+
+    // =========================================================
+    // Validation Blueprints (Anti-Update-Gap)
+    // =========================================================
+    function isValidUserAccount(data) {
+      return data.keys().hasAll([
+          'uid', 'email', 'displayName', 'photoUrl', 'hotelProperty',
+          'department', 'roleTitle', 'accountRole', 'status',
+          'createdAt', 'updatedAt', 'lastActiveAt'
+        ])
+        && data.keys().hasOnly([
+          'uid', 'email', 'displayName', 'photoUrl', 'hotelProperty',
+          'department', 'roleTitle', 'accountRole', 'status',
+          'createdAt', 'updatedAt', 'lastActiveAt'
+        ])
+        && isValidId(data.uid)
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 256
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120
+        && data.photoUrl is string && data.photoUrl.size() <= 1024
+        && data.hotelProperty is string && data.hotelProperty.size() >= 1 && data.hotelProperty.size() <= 160
+        && data.department is string && data.department.size() >= 1 && data.department.size() <= 80
+        && data.roleTitle is string && data.roleTitle.size() >= 1 && data.roleTitle.size() <= 120
+        && (data.accountRole == 'admin' || data.accountRole == 'learner')
+        && (data.status == 'active' || data.status == 'suspended')
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp
+        && data.lastActiveAt is timestamp;
+    }
+
+    function isValidLearnerProgress(data) {
+      return data.keys().hasAll([
+          'uid', 'displayName', 'hotelProperty', 'department',
+          'bookmarks', 'completedFoundationIds', 'completedModuleIds',
+          'foundationQuizBestScore', 'coursebookQuizBestScore',
+          'quizzesAttemptedCount', 'completedLessonsCount',
+          'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid', 'displayName', 'hotelProperty', 'department',
+          'bookmarks', 'completedFoundationIds', 'completedModuleIds',
+          'foundationQuizBestScore', 'coursebookQuizBestScore',
+          'quizzesAttemptedCount', 'completedLessonsCount',
+          'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.uid)
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120
+        && data.hotelProperty is string && data.hotelProperty.size() >= 1 && data.hotelProperty.size() <= 160
+        && data.department is string && data.department.size() >= 1 && data.department.size() <= 80
+        && isValidBoundedStringList(data.bookmarks, 300)
+        && isValidBoundedStringList(data.completedFoundationIds, 100)
+        && isValidBoundedStringList(data.completedModuleIds, 100)
+        && data.foundationQuizBestScore is int && data.foundationQuizBestScore >= 0 && data.foundationQuizBestScore <= 100
+        && data.coursebookQuizBestScore is int && data.coursebookQuizBestScore >= 0 && data.coursebookQuizBestScore <= 100
+        && data.quizzesAttemptedCount is int && data.quizzesAttemptedCount >= 0 && data.quizzesAttemptedCount <= 100000
+        && data.completedLessonsCount is int && data.completedLessonsCount >= 0 && data.completedLessonsCount <= 200
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidTourismCategory(cat) {
+      return cat == 'Hotel & Front Office'
+        || cat == 'Tours & Sightseeing'
+        || cat == 'Dining & Gastronomy'
+        || cat == 'Transit & Transportation'
+        || cat == 'Cultural Heritage'
+        || cat == 'VIP Guest Relations'
+        || cat == 'Wellness & Luxury Spa'
+        || cat == 'MICE & Events'
+        || cat == 'Recreation & Marine Sports';
+    }
+
+    function isValidCustomDictionaryEntry(data) {
+      return data.keys().hasAll([
+          'id', 'englishTerm', 'vietnameseTerm', 'frenchTerm',
+          'phoneticIpa', 'frenchIpa', 'partOfSpeech', 'category',
+          'vietnameseExplanation', 'sampleSentenceEn', 'sampleSentenceFr',
+          'sampleSentenceVi', 'luxuryHospitalityTip', 'isEssentialFor5Star',
+          'isPublished', 'authorUid', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'englishTerm', 'vietnameseTerm', 'frenchTerm',
+          'phoneticIpa', 'frenchIpa', 'partOfSpeech', 'category',
+          'vietnameseExplanation', 'sampleSentenceEn', 'sampleSentenceFr',
+          'sampleSentenceVi', 'luxuryHospitalityTip', 'isEssentialFor5Star',
+          'isPublished', 'authorUid', 'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && data.englishTerm is string && data.englishTerm.size() >= 1 && data.englishTerm.size() <= 200
+        && data.vietnameseTerm is string && data.vietnameseTerm.size() >= 1 && data.vietnameseTerm.size() <= 250
+        && data.frenchTerm is string && data.frenchTerm.size() <= 250
+        && data.phoneticIpa is string && data.phoneticIpa.size() <= 200
+        && data.frenchIpa is string && data.frenchIpa.size() <= 200
+        && (data.partOfSpeech == 'noun' || data.partOfSpeech == 'verb' || data.partOfSpeech == 'adjective' || data.partOfSpeech == 'phrase' || data.partOfSpeech == 'idiom')
+        && isValidTourismCategory(data.category)
+        && data.vietnameseExplanation is string && data.vietnameseExplanation.size() >= 1 && data.vietnameseExplanation.size() <= 1200
+        && data.sampleSentenceEn is string && data.sampleSentenceEn.size() >= 1 && data.sampleSentenceEn.size() <= 600
+        && data.sampleSentenceFr is string && data.sampleSentenceFr.size() <= 600
+        && data.sampleSentenceVi is string && data.sampleSentenceVi.size() >= 1 && data.sampleSentenceVi.size() <= 600
+        && data.luxuryHospitalityTip is string && data.luxuryHospitalityTip.size() <= 600
+        && data.isEssentialFor5Star is bool
+        && data.isPublished is bool
+        && isValidId(data.authorUid)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidCustomPhraseEntry(data) {
+      return data.keys().hasAll([
+          'id', 'category', 'categoryLabel', 'goldPhrase', 'goldPhraseFr',
+          'ipaFr', 'casualToAvoid', 'casualToAvoidFr', 'vietnameseMeaning',
+          'contextUsage', 'etiquetteTip', 'isPublished', 'authorUid',
+          'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'category', 'categoryLabel', 'goldPhrase', 'goldPhraseFr',
+          'ipaFr', 'casualToAvoid', 'casualToAvoidFr', 'vietnameseMeaning',
+          'contextUsage', 'etiquetteTip', 'isPublished', 'authorUid',
+          'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && (data.category == 'front-desk' || data.category == 'concierge' || data.category == 'dining' || data.category == 'cafe-barista' || data.category == 'recovery' || data.category == 'billing' || data.category == 'housekeeping')
+        && data.categoryLabel is string && data.categoryLabel.size() >= 1 && data.categoryLabel.size() <= 120
+        && data.goldPhrase is string && data.goldPhrase.size() >= 1 && data.goldPhrase.size() <= 600
+        && data.goldPhraseFr is string && data.goldPhraseFr.size() >= 1 && data.goldPhraseFr.size() <= 600
+        && data.ipaFr is string && data.ipaFr.size() <= 300
+        && data.casualToAvoid is string && data.casualToAvoid.size() >= 1 && data.casualToAvoid.size() <= 400
+        && data.casualToAvoidFr is string && data.casualToAvoidFr.size() <= 400
+        && data.vietnameseMeaning is string && data.vietnameseMeaning.size() >= 1 && data.vietnameseMeaning.size() <= 600
+        && data.contextUsage is string && data.contextUsage.size() >= 1 && data.contextUsage.size() <= 400
+        && data.etiquetteTip is string && data.etiquetteTip.size() >= 1 && data.etiquetteTip.size() <= 500
+        && data.isPublished is bool
+        && isValidId(data.authorUid)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidCustomLessonEntry(data) {
+      return data.keys().hasAll([
+          'id', 'track', 'department', 'titleEn', 'titleFr', 'titleVi',
+          'subtitleVi', 'corePrincipleVi', 'keyPhraseEn', 'keyPhraseFr',
+          'keyPhraseVi', 'doGuidelineVi', 'dontGuidelineVi',
+          'isPublished', 'authorUid', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'track', 'department', 'titleEn', 'titleFr', 'titleVi',
+          'subtitleVi', 'corePrincipleVi', 'keyPhraseEn', 'keyPhraseFr',
+          'keyPhraseVi', 'doGuidelineVi', 'dontGuidelineVi',
+          'isPublished', 'authorUid', 'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && (data.track == 'worker_foundation' || data.track == 'traveler_culture' || data.track == 'upskilling_module')
+        && data.department is string && data.department.size() >= 1 && data.department.size() <= 80
+        && data.titleEn is string && data.titleEn.size() >= 1 && data.titleEn.size() <= 200
+        && data.titleFr is string && data.titleFr.size() >= 1 && data.titleFr.size() <= 200
+        && data.titleVi is string && data.titleVi.size() >= 1 && data.titleVi.size() <= 200
+        && data.subtitleVi is string && data.subtitleVi.size() >= 1 && data.subtitleVi.size() <= 300
+        && data.corePrincipleVi is string && data.corePrincipleVi.size() >= 1 && data.corePrincipleVi.size() <= 1500
+        && data.keyPhraseEn is string && data.keyPhraseEn.size() >= 1 && data.keyPhraseEn.size() <= 500
+        && data.keyPhraseFr is string && data.keyPhraseFr.size() >= 1 && data.keyPhraseFr.size() <= 500
+        && data.keyPhraseVi is string && data.keyPhraseVi.size() >= 1 && data.keyPhraseVi.size() <= 500
+        && data.doGuidelineVi is string && data.doGuidelineVi.size() >= 1 && data.doGuidelineVi.size() <= 600
+        && data.dontGuidelineVi is string && data.dontGuidelineVi.size() >= 1 && data.dontGuidelineVi.size() <= 600
+        && data.isPublished is bool
+        && isValidId(data.authorUid)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidGlobalAnnouncement(data) {
+      return data.keys().hasAll([
+          'id', 'title', 'message', 'tone', 'targetTab',
+          'isActive', 'authorUid', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'title', 'message', 'tone', 'targetTab',
+          'isActive', 'authorUid', 'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 160
+        && data.message is string && data.message.size() >= 1 && data.message.size() <= 600
+        && (data.tone == 'info' || data.tone == 'curriculum' || data.tone == 'urgent')
+        && (data.targetTab == 'toc' || data.targetTab == 'foundation' || data.targetTab == 'coursebook' || data.targetTab == 'reader' || data.targetTab == 'dictionary' || data.targetTab == 'phrasebook' || data.targetTab == 'flashcards' || data.targetTab == 'bookmarks')
+        && data.isActive is bool
+        && isValidId(data.authorUid)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // =========================================================
+    // Collection 1: /users/{userId} (PII Isolated to Owner & Admin)
+    // =========================================================
+    match /users/{userId} {
+      allow get: if isVerifiedUser() && isValidId(userId) && (request.auth.uid == userId || isAdmin());
+      allow list: if isAdmin() && existing().uid is string;
+
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && request.auth.uid == userId
+        && isValidUserAccount(incoming())
+        && incoming().uid == request.auth.uid
+        && incoming().email == request.auth.token.email
+        && incoming().status == 'active'
+        && ((isAdmin() && incoming().accountRole == 'admin') || (!isAdmin() && incoming().accountRole == 'learner'))
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && incoming().lastActiveAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && isValidUserAccount(incoming())
+        && incoming().uid == existing().uid
+        && incoming().email == existing().email
+        && incoming().accountRole == existing().accountRole
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          // Action 1: Active Owner updates profile & activity heartbeat
+          (
+            request.auth.uid == userId
+            && existing().status == 'active'
+            && incoming().status == existing().status
+            && incoming().lastActiveAt == request.time
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'displayName', 'photoUrl', 'hotelProperty', 'department',
+              'roleTitle', 'updatedAt', 'lastActiveAt'
+            ])
+          )
+          ||
+          // Action 2: Admin manages user access status or directory metadata (cannot suspend admin account)
+          (
+            isAdmin()
+            && incoming().lastActiveAt == existing().lastActiveAt
+            && (existing().accountRole != 'admin' || incoming().status == 'active')
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'displayName', 'hotelProperty', 'department', 'roleTitle',
+              'status', 'updatedAt'
+            ])
+          )
+        );
+
+      allow delete: if isAdmin() && isValidId(userId) && userId != request.auth.uid;
+    }
+
+    // =========================================================
+    // Collection 2: /userProgress/{userId}
+    // =========================================================
+    match /userProgress/{userId} {
+      allow get: if isVerifiedUser()
+        && isValidId(userId)
+        && (isAdmin() || (request.auth.uid == userId && isCallerActive(request.auth.uid)));
+
+      allow list: if isAdmin() && existing().uid is string;
+
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && request.auth.uid == userId
+        && isValidLearnerProgress(incoming())
+        && incoming().uid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && isCallerActive(request.auth.uid);
+
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && isValidLearnerProgress(incoming())
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          // Action 1: Active Learner syncs bookmarks, lessons, and quiz scores
+          (
+            request.auth.uid == userId
+            && isCallerActive(request.auth.uid)
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'displayName', 'hotelProperty', 'department',
+              'bookmarks', 'completedFoundationIds', 'completedModuleIds',
+              'foundationQuizBestScore', 'coursebookQuizBestScore',
+              'quizzesAttemptedCount', 'completedLessonsCount', 'updatedAt'
+            ])
+          )
+          ||
+          // Action 2: Admin override / reset
+          (
+            isAdmin()
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'displayName', 'hotelProperty', 'department',
+              'bookmarks', 'completedFoundationIds', 'completedModuleIds',
+              'foundationQuizBestScore', 'coursebookQuizBestScore',
+              'quizzesAttemptedCount', 'completedLessonsCount', 'updatedAt'
+            ])
+          )
+        );
+
+      allow delete: if isAdmin() && isValidId(userId);
+    }
+
+    // =========================================================
+    // Collection 3: /customDictionary/{entryId}
+    // =========================================================
+    match /customDictionary/{entryId} {
+      allow get: if isVerifiedUser()
+        && isValidId(entryId)
+        && (isAdmin() || (existing().isPublished == true && isCallerActive(request.auth.uid)));
+
+      allow list: if isVerifiedUser()
+        && ((isAdmin() && existing().id is string) || (existing().isPublished == true && isCallerActive(request.auth.uid)));
+
+      allow create: if isAdmin()
+        && isValidId(entryId)
+        && isValidCustomDictionaryEntry(incoming())
+        && incoming().id == entryId
+        && incoming().authorUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid));
+
+      allow update: if isAdmin()
+        && isValidId(entryId)
+        && isValidCustomDictionaryEntry(incoming())
+        && incoming().id == existing().id
+        && incoming().authorUid == existing().authorUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'englishTerm', 'vietnameseTerm', 'frenchTerm', 'phoneticIpa',
+          'frenchIpa', 'partOfSpeech', 'category', 'vietnameseExplanation',
+          'sampleSentenceEn', 'sampleSentenceFr', 'sampleSentenceVi',
+          'luxuryHospitalityTip', 'isEssentialFor5Star', 'isPublished', 'updatedAt'
+        ]);
+
+      allow delete: if isAdmin() && isValidId(entryId);
+    }
+
+    // =========================================================
+    // Collection 4: /customPhrases/{phraseId}
+    // =========================================================
+    match /customPhrases/{phraseId} {
+      allow get: if isVerifiedUser()
+        && isValidId(phraseId)
+        && (isAdmin() || (existing().isPublished == true && isCallerActive(request.auth.uid)));
+
+      allow list: if isVerifiedUser()
+        && ((isAdmin() && existing().id is string) || (existing().isPublished == true && isCallerActive(request.auth.uid)));
+
+      allow create: if isAdmin()
+        && isValidId(phraseId)
+        && isValidCustomPhraseEntry(incoming())
+        && incoming().id == phraseId
+        && incoming().authorUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid));
+
+      allow update: if isAdmin()
+        && isValidId(phraseId)
+        && isValidCustomPhraseEntry(incoming())
+        && incoming().id == existing().id
+        && incoming().authorUid == existing().authorUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'category', 'categoryLabel', 'goldPhrase', 'goldPhraseFr',
+          'ipaFr', 'casualToAvoid', 'casualToAvoidFr', 'vietnameseMeaning',
+          'contextUsage', 'etiquetteTip', 'isPublished', 'updatedAt'
+        ]);
+
+      allow delete: if isAdmin() && isValidId(phraseId);
+    }
+
+    // =========================================================
+    // Collection 5: /customLessons/{lessonId}
+    // =========================================================
+    match /customLessons/{lessonId} {
+      allow get: if isVerifiedUser()
+        && isValidId(lessonId)
+        && (isAdmin() || (existing().isPublished == true && isCallerActive(request.auth.uid)));
+
+      allow list: if isVerifiedUser()
+        && ((isAdmin() && existing().id is string) || (existing().isPublished == true && isCallerActive(request.auth.uid)));
+
+      allow create: if isAdmin()
+        && isValidId(lessonId)
+        && isValidCustomLessonEntry(incoming())
+        && incoming().id == lessonId
+        && incoming().authorUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid));
+
+      allow update: if isAdmin()
+        && isValidId(lessonId)
+        && isValidCustomLessonEntry(incoming())
+        && incoming().id == existing().id
+        && incoming().authorUid == existing().authorUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'track', 'department', 'titleEn', 'titleFr', 'titleVi',
+          'subtitleVi', 'corePrincipleVi', 'keyPhraseEn', 'keyPhraseFr',
+          'keyPhraseVi', 'doGuidelineVi', 'dontGuidelineVi',
+          'isPublished', 'updatedAt'
+        ]);
+
+      allow delete: if isAdmin() && isValidId(lessonId);
+    }
+
+    // =========================================================
+    // Collection 6: /announcements/{announcementId}
+    // =========================================================
+    match /announcements/{announcementId} {
+      allow get: if isVerifiedUser()
+        && isValidId(announcementId)
+        && (isAdmin() || (existing().isActive == true && isCallerActive(request.auth.uid)));
+
+      allow list: if isVerifiedUser()
+        && ((isAdmin() && existing().id is string) || (existing().isActive == true && isCallerActive(request.auth.uid)));
+
+      allow create: if isAdmin()
+        && isValidId(announcementId)
+        && isValidGlobalAnnouncement(incoming())
+        && incoming().id == announcementId
+        && incoming().authorUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid));
+
+      allow update: if isAdmin()
+        && isValidId(announcementId)
+        && isValidGlobalAnnouncement(incoming())
+        && incoming().id == existing().id
+        && incoming().authorUid == existing().authorUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'message', 'tone', 'targetTab', 'isActive', 'updatedAt'
+        ]);
+
+      allow delete: if isAdmin() && isValidId(announcementId);
+    }
+  }
+}

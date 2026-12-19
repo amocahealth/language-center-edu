@@ -1,0 +1,132 @@
+{
+  "id": "module-7-spa",
+  "number": 7,
+  "title": "Luxury Spa Rituals & Holistic Wellness Consultation",
+  "subtitle": "Sensory aromatherapy consultations, hydrotherapy circuits, and restorative post-treatment guidance",
+  "department": "Wellness & Spa",
+  "contactHours": 3,
+  "iconName": "Sparkles",
+  "taxonomy": {
+    "division": "Wellness & Recreation",
+    "competencyLevel": "Essential 5-Star",
+    "skills": [
+      "Holistic Intake Consultation",
+      "Aromatherapy Lexicon",
+      "Hydrotherapy Guidance",
+      "Mindful Post-Treatment Decorum"
+    ],
+    "forbesStandards": [
+      "FS-01",
+      "FS-02",
+      "FS-04"
+    ],
+    "tags": [
+      "Spa",
+      "Wellness",
+      "Onsen",
+      "Aromatherapy"
+    ]
+  },
+  "description": "Curate transformative wellness sanctuaries. Learn anatomical consultation vocabulary, bespoke essential oil blending, thermal hydrotherapy circuit navigation, and the tranquil cadence essential for world-class luxury spas.",
+  "objectives": [
+    "Conduct in-depth holistic consultations inquiring into physical fatigue and muscle tension.",
+    "Articulate aromatherapy therapeutic benefits (lavender, eucalyptus, vetiver, frankincense) with sensory eloquence.",
+    "Guide guests through thermal suites (Japanese onsen, Himalayan salt chambers, cold plunges).",
+    "Deliver post-treatment herbal tonics with unhurried mindfulness."
+  ],
+  "vocabulary": [
+    {
+      "id": "v7-1",
+      "luxuryPhrase": "Allow me to introduce our bespoke essential oil flight so your senses may select today's therapeutic journey.",
+      "casualToAvoid": "Pick which oil smells good to you.",
+      "phoneticIpa": "/əˈlaʊ miː tuː ˌɪntrəˈdjuːs ˈaʊər bɪˈspoʊk ɪˈsɛnʃəl ɔɪl flaɪt/",
+      "department": "Wellness & Spa",
+      "contextUsage": "Pre-massage sensory consultation.",
+      "explanation": "Elevates scent selection into an intuitive aromatic ritual.",
+      "luxuryPhraseFr": "Ce rituel signature associe les bienfaits reminéralisants des algues marines bretonnes à un massage enveloppant aux pierres volcaniques chaudes.",
+      "luxuryPhraseVi": "Liệu trình đặc trưng này kết hợp khoáng chất tái tạo từ tảo biển Brittany và bài mát-xa ôm trọn cơ thể bằng đá núi lửa ấm.",
+      "casualToAvoidFr": "Ce massage utilise des pierres chaudes et de la boue pour détendre le dos.",
+      "casualToAvoidVi": "Bài mát-xa này dùng đá nóng với bùn đắp lên lưng cho đỡ mỏi.",
+      "phoneticIpaFr": "/sə ʁi.tɥɛl si.ɲa.tyʁ a.sɔ.si le bjɛ̃.fɛ ʁə.mi.ne.ʁa.li.zɑ̃ de.z‿alɡ ma.ʁin/",
+      "explanationFr": "Évoque une expérience polysensorielle régénératrice plutôt qu'une prestation mécanique.",
+      "explanationVi": "Khơi gợi trải nghiệm đa giác quan phục hồi sức sống thay vì một dịch vụ xoa bóp đơn thuần."
+    },
+    {
+      "id": "v7-2",
+      "luxuryPhrase": "We invite you to immerse in our Himalayan salt sauna for twenty minutes to prepare your respiratory system.",
+      "casualToAvoid": "You can go wait in the sauna before your massage.",
+      "phoneticIpa": "/wiː ɪnˈvaɪt juː tuː ɪˈmɜːrs ɪn ˈaʊər ˌhɪməˈleɪən sɔːlt ˈsɔːnə/",
+      "department": "Wellness & Spa",
+      "contextUsage": "Guiding guest to the thermal bathing suite.",
+      "explanation": "Frames the wait time as an intentional thermal health phase.",
+      "luxuryPhraseFr": "Prenez tout votre temps dans notre salon de relaxation ; une infusion bio à la verveine et au miel d'acacia vous y attend.",
+      "luxuryPhraseVi": "Xin Ngài cứ thong thả nghỉ ngơi tại phòng thư giãn; một tách trà cỏ roi ngựa hữu cơ kèm mật ong hoa keo đã sẵn sàng phục vụ Ngài.",
+      "casualToAvoidFr": "Votre séance est finie, vous devez libérer la cabine.",
+      "casualToAvoidVi": "Hết giờ mát-xa rồi, mời anh ra ngoài để dọn phòng.",
+      "phoneticIpaFr": "/pʁə.ne tu vɔtʁ tɑ̃ dɑ̃ nɔtʁ sa.lɔ̃ də ʁə.lak.sa.sjɔ̃/",
+      "explanationFr": "Prolonge la sensation de plénitude sans brusquer la fin du soin.",
+      "explanationVi": "Kéo dài cảm giác bình yên, không bao giờ hối thúc khách rời khỏi không gian trị liệu."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-7-1",
+      "title": "Sensory Spa Consultation",
+      "targetPhrase": "Our 90-minute restorative ritual incorporates warm basalt river stones and organic French lavender to relieve deep myofascial tension.",
+      "phoneticIpa": "/ˈaʊər ˈnaɪnti ˈmɪnɪt rɪˈstɔːrətɪv ˈrɪtʃuəl ɪnˈkɔːrpəreɪts wɔːrm bəˈsɔːlt ˈrɪvər stoʊnz/",
+      "department": "Wellness & Spa",
+      "context": "Explaining signature treatment modalities.",
+      "difficulty": "Essential",
+      "audioTip": "Soft, gentle pitch with prolonged soothing vowels.",
+      "titleFr": "Consultation Préalable de Bien-être",
+      "titleVi": "Thăm Khám Thể Trạng Trước Trị Liệu",
+      "targetPhraseFr": "Puis-je vous inviter à m'indiquer les zones de tension que vous souhaiteriez que notre thérapeute soulage en priorité aujourd'hui ?",
+      "phoneticIpaFr": "/pɥi.ʒə vu.z‿ɛ̃.vi.te a m‿ɛ̃.di.ke le zon də tɑ̃.sjɔ̃ kə vu swa.tʁi.je/",
+      "audioTipFr": "Diction apaisante, tempo ralenti invitant à la confidence et au lâcher-prise.",
+      "audioTipVi": "Tốc độ nói chậm rãi, êm ái khích lệ khách chia sẻ tình trạng mệt mỏi."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-7-1",
+      "title": "The Sensitive Ailment & Deep Tissue Spa Consultation",
+      "department": "Wellness & Spa",
+      "difficulty": "Standard VIP",
+      "guestName": "Claire Bennett",
+      "guestTitle": "Tech Executive & Endurance Athlete",
+      "guestPersona": "Exhausted from high-altitude trekking, has acute lower back tension, wary of generic massage routines.",
+      "initialMood": "In pain, seeking clinical and sensory relief.",
+      "situationContext": "Ms. Bennett visits the spa desk looking for deep myofascial relief following a 3-day mountain trek.",
+      "guestInitialMessage": "Good morning. I finished a grueling mountain trek yesterday and my lower back and shoulders are severely knotted. I need an intensive, therapeutic treatment, not just light stroking.",
+      "learningObjectives": [
+        "Validate muscle tightness with anatomical empathy.",
+        "Present the Volcanic Basalt Stone ritual with clinical expertise.",
+        "Guide her to the thermal onsen pre-treatment."
+      ],
+      "recommendedVocabulary": [
+        "Myofascial tension",
+        "Volcanic basalt stones",
+        "Thermal onsen circuit",
+        "Customized pressure protocol"
+      ]
+    }
+  ],
+  "titleFr": "Spa Holistique, Thalassothérapie & Soins d'Exception",
+  "titleVi": "Spa Thư Giãn, Trị Liệu Toàn Diện & Thủy Liệu Pháp",
+  "subtitleFr": "Diagnostic cutané sur mesure, rituels ancestraux et quiétude absolue",
+  "subtitleVi": "Thăm khám làn da cá nhân hóa, liệu pháp thảo dược cổ truyền và không gian tĩnh tại",
+  "descriptionFr": "Guidez les hôtes vers une renaissance physique et spirituelle. Maîtrisez le lexique du bien-être, les consultations cutanées personnalisées, les bienfaits de la thalassothérapie et la création d'une atmosphère de sérénité.",
+  "descriptionVi": "Dẫn dắt khách hàng bước vào hành trình hồi sinh thể chất và tinh thần. Thành thạo ngôn từ chăm sóc sức khỏe, tư vấn làn da chuyên sâu, thủy liệu pháp và kiến tạo không gian an yên.",
+  "objectivesFr": [
+    "Conduire une consultation bien-être préliminaire avec délicatesse et précision médicale.",
+    "Expliquer les vertus thérapeutiques des huiles rares et enveloppements marins.",
+    "Respecter l'intimité et la pudeur de l'hôte lors des transitions en cabine.",
+    "Maintenir une atmosphère feutrée et une diction relaxante."
+  ],
+  "objectivesVi": [
+    "Thực hiện bước lắng nghe tư vấn sức khỏe ban đầu với sự tế nhị và chuẩn xác.",
+    "Thuyết minh công dụng trị liệu của tinh dầu quý hiếm và bùn khoáng đại dương.",
+    "Tôn trọng tuyệt đối sự riêng tư và kín đáo của khách trong suốt quá trình trị liệu.",
+    "Duy trì giọng nói trầm ấm, thư thái tạo cảm giác xoa dịu tâm hồn."
+  ]
+}

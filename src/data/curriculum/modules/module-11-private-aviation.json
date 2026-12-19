@@ -1,0 +1,152 @@
+{
+  "id": "module-11-private-aviation",
+  "number": 11,
+  "title": "Private Jet Aviation, Helipad Protocol & Executive Chauffeur",
+  "subtitle": "FBO tarmac clearances, silent cabin protocol, and seamless diplomatic transit",
+  "department": "Concierge",
+  "contactHours": 3,
+  "iconName": "Plane",
+  "taxonomy": {
+    "division": "Guest Experience & Relations",
+    "competencyLevel": "Ultra-Luxury Bespoke",
+    "skills": [
+      "FBO Tarmac Escort",
+      "Helipad Landing Decorum",
+      "Executive Chauffeur Protocol",
+      "Silent Cabin Etiquette"
+    ],
+    "forbesStandards": [
+      "FS-01",
+      "FS-02",
+      "FS-04"
+    ],
+    "tags": [
+      "Private Jet",
+      "Aviation",
+      "Helipad",
+      "Chauffeur",
+      "VIP Transit"
+    ]
+  },
+  "description": "Orchestrate ultra-exclusive arrivals by private aviation and presidential motorcades. Master tarmac VIP greetings at private FBO terminals, coordinating rooftop helipad touch-downs, handling airside customs clearances with discreet confidentiality, and executing silent cabin chauffeur journeys.",
+  "objectives": [
+    "Coordinate seamless FBO (Fixed-Base Operator) tarmac airside escorts for private charter passengers.",
+    "Execute rooftop helipad arrival and departure safety protocols with composed elegance.",
+    "Communicate vehicular climate, beverage, and route preferences with discretion.",
+    "Maintain absolute confidentiality regarding tail numbers, passenger manifests, and travel itineraries."
+  ],
+  "vocabulary": [
+    {
+      "id": "v11-1",
+      "luxuryPhrase": "Our private armored Mercedes-Maybach is cleared for direct airside tarmac rendezvous at the signature FBO terminal.",
+      "casualToAvoid": "The car will pick you up next to the plane on the runway.",
+      "phoneticIpa": "/ˈaʊər ˈpraɪvɪt ˈɑːrmərd ˈmɜːrseɪdiːz ˈmeɪbɑːx ɪz klɪərd fɔːr daɪˈrɛkt ˈɛərsaɪd ˈtɑːrmæk ˈrɒndeɪvuː/",
+      "department": "Concierge",
+      "contextUsage": "Confirming private jet tarmac transfer arrangements for VVIPs.",
+      "explanation": "Establishes institutional security clearance and highest-tier transport logistics.",
+      "luxuryPhraseFr": "Votre limousine ministérielle a été autorisée à accéder directement au pied de la passerelle de votre Gulfstream G650.",
+      "luxuryPhraseVi": "Đoàn xe limousine của Ngài đã được cấp phép tiến thẳng vào chân cầu thang chuyên cơ Gulfstream G650.",
+      "casualToAvoidFr": "Vous devez attendre le bus pour aller jusqu'à votre avion.",
+      "casualToAvoidVi": "Anh phải đợi xe bus chở ra máy bay nhé.",
+      "phoneticIpaFr": "/vɔtʁ li.mu.zin mi.nis.te.ʁjɛl a e.te o.tɔ.ʁi.ze a ak.se.de di.ʁɛk.tə.mɑ̃ o pje də la pa.sʁɛl/",
+      "explanationFr": "Confirme le statut d'exception d'un embarquement sans aucune rupture de confort ni regard extérieur.",
+      "explanationVi": "Khẳng định đặc quyền thượng đỉnh khi di chuyển trực tiếp không qua phòng chờ công cộng."
+    },
+    {
+      "id": "v11-2",
+      "luxuryPhrase": "The penthouse helipad will be illuminated and pre-cleared for your twin-engine Agusta arrival at sunset.",
+      "casualToAvoid": "You can land your helicopter on the roof at about six.",
+      "phoneticIpa": "/ðə ˈpɛntˌhaʊs ˈhɛlɪpæd wɪl biː ɪˈluːmɪneɪtɪd ænd priː klɪərd/",
+      "department": "Concierge",
+      "contextUsage": "Coordinating rooftop helicopter transfer with private flight dispatchers.",
+      "explanation": "Demonstrates precision aviation terminology and anticipation of guest safety.",
+      "luxuryPhraseFr": "L'ensemble des formalités d'immigration a été accompli avec succès en salon VIP pendant que vos bagages étaient chargés en soute.",
+      "luxuryPhraseVi": "Toàn bộ thủ tục thông quan xuất nhập cảnh đã được hoàn tất tại phòng khánh tiết trong khi hành lý được đưa lên khoang.",
+      "casualToAvoidFr": "Allez faire la queue au guichet des douanes pour tamponner votre passeport.",
+      "casualToAvoidVi": "Ra xếp hàng ở quầy hải quan đóng dấu hộ chiếu đi anh.",
+      "phoneticIpaFr": "/l‿ɑ̃.sɑ̃bl de fɔʁ.ma.li.te d‿i.mi.ɡʁa.sjɔ̃ a e.te a.kɔ̃.pli a.vɛk sy.ksɛ/",
+      "explanationFr": "Élimine toute sensation de bureaucratie et démontre une efficacité silencieuse.",
+      "explanationVi": "Triệt tiêu cảm giác phiền toái hành chính, thể hiện sự chu toàn của dịch vụ mặt đất cao cấp."
+    },
+    {
+      "id": "v11-3",
+      "luxuryPhrase": "Your dedicated chauffeur, Arthur, will maintain a silent cabin environment so you may attend to confidential business calls.",
+      "casualToAvoid": "The driver won't talk so you can talk on your phone.",
+      "phoneticIpa": "/jɔːr ˈdɛdɪkeɪtɪd ˈʃoʊfər ˈɑːrθər wɪl meɪnˈteɪn ə ˈsaɪlənt ˈkæbɪn ɪnˈvaɪrənmənt/",
+      "department": "Concierge",
+      "contextUsage": "Informing an executive of in-transit privacy protocols.",
+      "explanation": "Assures the traveler of total acoustic privacy and professional discretion."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-11-1",
+      "title": "Private Jet Tarmac Briefing",
+      "targetPhrase": "Air traffic control has granted immediate tarmac clearance; your luggage is transferring directly from your Gulfstream G650 to the presidential suite.",
+      "phoneticIpa": "/ɛər ˈtræfɪk kənˈtroʊl hæz ˈɡræntɪd ɪˈmiːdiət ˈtɑːrmæk ˈklɪərəns/",
+      "department": "Concierge",
+      "context": "Briefing a private jet passenger upon landing.",
+      "difficulty": "Advanced",
+      "audioTip": "Smooth, reassuring cadence conveying complete logistical mastery.",
+      "titleFr": "Briefing d'Accueil sur le Tarmac VIP",
+      "titleVi": "Nghi Thức Đón Khách Dưới Chân Cầu Thang Chuyên Cơ",
+      "targetPhraseFr": "Bienvenue à Paris, Votre Altesse Royale. Votre hélicoptère est préchauffé sur l'aire adjacente pour votre transfert immédiat vers la côte.",
+      "phoneticIpaFr": "/bjɛ̃.və.ny a pa.ʁi vɔ.tʁ‿al.tɛs ʁwa.jal vɔtʁ e.li.kɔp.tɛʁ ɛ pʁe.ʃo.fe syʁ l‿ɛʁ ad.ʒa.sɑ̃t/",
+      "audioTipFr": "Voix claire et posée capable de dominer avec élégance le bruit résiduel des réacteurs.",
+      "audioTipVi": "Giọng nói vang rõ ràng, đĩnh đạc và chuẩn xác bất chấp tiếng ồn động cơ trên đường băng."
+    },
+    {
+      "id": "drill-11-2",
+      "title": "Helipad Touch-down Protocol",
+      "targetPhrase": "Please remain seated with seatbelts fastened until our helipad marshals signal complete rotor shutdown.",
+      "phoneticIpa": "/pliːz rɪˈmeɪn ˈsiːtɪd wɪð ˈsiːtbɛlts ˈfæsənd ənˈtɪl ˈaʊər ˈhɛlɪpæd ˈmɑːrʃəlz ˈsɪɡnəl/",
+      "department": "Concierge",
+      "context": "Safety protocol for guests landing on the rooftop helipad.",
+      "difficulty": "Essential",
+      "audioTip": "Clear, firm, yet courteous announcement voice."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-11-1",
+      "title": "The Last-Minute Flight Diversion & Helipad Transfer",
+      "department": "Concierge",
+      "difficulty": "Ultra-Luxury Bespoke",
+      "guestName": "Princess Noor Al-Thani",
+      "guestTitle": "Royal Envoy & Cultural Ambassador",
+      "guestPersona": "Royal dignity, pressed for time due to an impromptu diplomatic summit, requiring rapid helicopter transfer from the airport to avoid city gridlock.",
+      "initialMood": "Anxious about arrival timing, expecting flawless logistical agility.",
+      "situationContext": "Her Highness's flight is landing 40 minutes earlier than scheduled at the private jet terminal, requiring immediate dispatch of the resort's twin-engine helicopter to the airport.",
+      "guestInitialMessage": "Concierge, our pilot informs us we are touching down in fifteen minutes at the Signature FBO. Can your rooftop helicopter transfer be positioned immediately so I do not miss the opening address?",
+      "learningObjectives": [
+        "Reassure Her Highness with instant calm and decisive logistical action.",
+        "Confirm airside ground handling and direct helicopter apron transfer.",
+        "Ensure luggage is transported separately to the Royal Suite via chauffeured vehicle."
+      ],
+      "recommendedVocabulary": [
+        "Leave this matter entirely in our hands, Your Highness",
+        "Helicopter rotor spin-up in progress",
+        "Direct apron-to-skid transfer",
+        "Luggage dispatched securely via motorcade"
+      ]
+    }
+  ],
+  "titleFr": "Aviation Privée, Terminal FBO & Yachts de Luxe",
+  "titleVi": "Hàng Không Tư Nhân, Nhà Ga VIP FBO & Du Thuyền Siêu Sang",
+  "subtitleFr": "Formalités en salon d'honneur, embarquement discret sur le tarmac et service à bord",
+  "subtitleVi": "Thủ tục hải quan tại phòng khánh tiết, đón tiếp chân cầu thang máy bay và tiện ích chuyên cơ",
+  "descriptionFr": "Accueillez les passagers des jets d'affaires et propriétaires de superyachts. Maîtrisez le protocole d'embarquement direct sur tarmac (ramp access), la gestion des douanes privatisées et la gastronomie haute altitude.",
+  "descriptionVi": "Đón tiếp các chủ sở hữu chuyên cơ phản lực tư nhân và siêu du thuyền. Nắm vững quy trình đưa xe đón tận chân cầu thang máy bay trên đường băng, thông quan VIP tại phòng khánh tiết và ẩm thực chuyên cơ.",
+  "objectivesFr": [
+    "Accueillir les passagers dès la passerelle de leur jet privé avec discrétion absolue.",
+    "Coordonner les formalités douanières et d'immigration en salon privé sans attente.",
+    "Superviser le catering aérien gastronomique selon les intolérances de chaque passager.",
+    "Coordonner le transfert direct du jet privé vers l'héliport ou le yacht amarré."
+  ],
+  "objectivesVi": [
+    "Đón tiếp khách ngay tại chân cầu thang chuyên cơ với phong thái trang trọng và bảo mật cao.",
+    "Điều phối thủ tục xuất nhập cảnh và hải quan trực tiếp tại phòng VIP mà không cần xếp hàng.",
+    "Giám sát dịch vụ cung ứng suất ăn ẩm thực cao cấp cho chuyến bay theo thực đơn đặt riêng.",
+    "Kết nối đưa đón thông suốt từ đường băng chuyên cơ đến bãi đáp trực thăng hoặc du thuyền."
+  ]
+}

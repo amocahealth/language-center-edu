@@ -1,0 +1,152 @@
+{
+  "id": "module-10-mixology-cigar",
+  "number": 10,
+  "title": "Haute Mixology, Speakeasy Decorum & Cigar Connoisseurship",
+  "subtitle": "Artisanal cocktail storytelling, rare vintage spirits, and bespoke humidor rituals",
+  "department": "Food & Beverage",
+  "contactHours": 3,
+  "iconName": "Wine",
+  "taxonomy": {
+    "division": "Food & Beverage Division",
+    "competencyLevel": "Essential 5-Star",
+    "skills": [
+      "Mixology Storytelling",
+      "Rare Spirit Lore",
+      "Humidor Cigar Protocol",
+      "Speakeasy Hospitality"
+    ],
+    "forbesStandards": [
+      "FS-01",
+      "FS-02",
+      "FS-04"
+    ],
+    "tags": [
+      "Mixology",
+      "Cocktails",
+      "Whiskey",
+      "Cigars",
+      "Speakeasy"
+    ]
+  },
+  "description": "Step behind the private cocktail salon and speakeasy bar. Master the linguistic theater of bespoke mixology, describing rare single-cask bourbons, artisanal botanical infusions, hand-carved crystal ice diamonds, and ceremonial cigar humidor selections.",
+  "objectives": [
+    "Narrate cocktail origins and distillation techniques using evocative sensory imagery.",
+    "Present rare vintage spirits (Japanese single malts, pre-phylloxera cognacs) with historical reverence.",
+    "Guide guests through the humidor with expertise on ring gauges, wrappers, and aging profiles.",
+    "Recommend sophisticated digestif pairings while maintaining calm, convivial lounge decorum."
+  ],
+  "vocabulary": [
+    {
+      "id": "v10-1",
+      "luxuryPhrase": "Allow me to introduce our signature smoked Old Fashioned, infused with charred French oak and twenty-year-old Pappy Van Winkle bourbon.",
+      "casualToAvoid": "Here's your whiskey drink with some smoke.",
+      "phoneticIpa": "/əˈlaʊ miː tuː ˌɪntrəˈdjuːs ˈaʊər ˈsɪɡnətʃər smoʊkt oʊld ˈfæʃənd/",
+      "department": "Food & Beverage",
+      "contextUsage": "Presenting bespoke table-side smoked cocktail craft.",
+      "explanation": "Elevates the cocktail preparation into sensory theater and honors the pedigree of rare small-batch spirits.",
+      "luxuryPhraseFr": "Permettez-moi de vous faire déguster ce Cognac d'exception issu de fûts centenaires, révélant des notes envoûtantes de figue confite, de cuir de Russie et de boîte à cigares.",
+      "luxuryPhraseVi": "Xin phép được mời Ngài thưởng thức dòng Cognac quý hiếm từ những thùng gỗ sồi trăm năm, tỏa ngát hương sung ngào đường, da thuộc Nga và gỗ thơm.",
+      "casualToAvoidFr": "Voilà un verre de vieux cognac bien fort.",
+      "casualToAvoidVi": "Đây là ly rượu mạnh lâu năm, uống nặng đô lắm đó.",
+      "phoneticIpaFr": "/pɛʁ.mɛ.te mwa də vu fɛʁ de.ɡys.te sə kɔ.ɲak d‿ɛk.sɛp.sjɔ̃ i.sy də fy sɑ̃.tə.nɛʁ/",
+      "explanationFr": "Invite à une méditation sensorielle autour du temps et du savoir-faire des maîtres de chai.",
+      "explanationVi": "Khơi gợi cảm xúc trầm trồ trước thời gian ủ ròng rã và bàn tay tài hoa của nghệ nhân ủ rượu."
+    },
+    {
+      "id": "v10-2",
+      "luxuryPhrase": "May I present our Spanish cedar humidor, featuring hand-rolled Cuban Cohiba Behike and vintage Arturo Fuente OpusX?",
+      "casualToAvoid": "Do you want to buy a cigar from the box?",
+      "phoneticIpa": "/meɪ aɪ prɪˈzɛnt ˈaʊər ˈspænɪʃ ˈsiːdər ˈhjuːmɪˌdɔːr/",
+      "department": "Food & Beverage",
+      "contextUsage": "Inviting a discerning patron to the outdoor cigar terrace or private smoking lounge.",
+      "explanation": "Demonstrates mastery of rare vitolas and proper hygrometric preservation standards.",
+      "luxuryPhraseFr": "Si vous le permettez, je vais procéder à la coupe nette de votre Cohiba Behike et à son allumage délicat au moyen de cette lamelle de cèdre espagnol.",
+      "luxuryPhraseVi": "Nếu Ngài cho phép, tôi xin thực hiện nhát cắt dứt khoát cho điếu Cohiba Behike và châm lửa êm ái bằng thanh gỗ tuyết tùng Tây Ban Nha này.",
+      "casualToAvoidFr": "Prenez ce briquet pour allumer votre cigare.",
+      "casualToAvoidVi": "Cầm cái bật lửa này mà châm hút thuốc đi anh.",
+      "phoneticIpaFr": "/si vu lə pɛʁ.mɛ.te ʒə vɛ pʁɔ.se.de a la kup nɛt də vɔtʁ si.ɡaʁ/",
+      "explanationFr": "Le cèdre évite les odeurs de soufre ou d'essence et magnifie les arômes originels de la feuille de tabac.",
+      "explanationVi": "Thanh gỗ tuyết tùng loại bỏ mùi khét của hóa chất ga bật lửa, giữ nguyên vẹn hương tinh túy của lá thuốc."
+    },
+    {
+      "id": "v10-3",
+      "luxuryPhrase": "We serve this rare Japanese Yamazaki eighteen with a hand-carved glacial crystal sphere to ensure minimal dilution.",
+      "casualToAvoid": "We put an ice ball in it so it doesn't melt too fast.",
+      "phoneticIpa": "/wiː sɜːrv ðɪs rɛər ˌdʒæpəˈniːz jɑːməˈzɑːki ˌeɪˈtiːn wɪð ə hænd kɑːrvd ˈɡleɪʃəl ˈkrɪstəl sfɪər/",
+      "department": "Food & Beverage",
+      "contextUsage": "Serving ultra-premium neat spirits.",
+      "explanation": "Communicates high culinary standards and respect for the spirit's aromatic integrity."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-10-1",
+      "title": "Artisanal Cocktail Storytelling",
+      "targetPhrase": "This botanical gin libation features hand-foraged Scottish heather, macerated Amalfi lemons, and delicate elderflower tonic.",
+      "phoneticIpa": "/ðɪs bəˈtænɪkəl dʒɪn laɪˈbeɪʃən ˈfiːtʃərz hænd ˈfɔːrɪdʒd ˈskɒtɪʃ ˈhɛðər/",
+      "department": "Food & Beverage",
+      "context": "Describing signature gin trolley cocktails in a cocktail lounge.",
+      "difficulty": "Essential",
+      "audioTip": "Vibrant, evocative cadence with precise pronunciation of botanical aromatics.",
+      "titleFr": "Recommandation d'Accord Spiritueux & Cigare",
+      "titleVi": "Tư Vấn Kết Hợp Rượu Mạnh & Xì Gà",
+      "targetPhraseFr": "Pour accompagner la puissance terreuse de ce Robusto, je vous suggère un single malt d'Islay vieilli en fût de xérès, dont la tourbe salivante épousera la richesse aromatique.",
+      "phoneticIpaFr": "/puʁ a.kɔ̃.pa.ɲe la pɥi.sɑ̃s tɛ.ʁøz də sə ʁɔ.bys.to ʒə vu syɡ.ʒɛʁ œ̃ sɛ̃.ɡl malt d‿aj.lɛ/",
+      "audioTipFr": "Voix intime, chaleureuse et posée, créant une atmosphère de club privé exclusif.",
+      "audioTipVi": "Giọng nói trầm ấm, cuốn hút tạo không khí thân mật của câu lạc bộ quý ông thượng lưu."
+    },
+    {
+      "id": "drill-10-2",
+      "title": "Vintage Spirit & Humidor Consultation",
+      "targetPhrase": "For your digestif, I recommend this 1975 Bas-Armagnac paired harmoniously with a medium-bodied Churchill vitola.",
+      "phoneticIpa": "/fɔːr jɔːr ˌdiːʒɛsˈtiːf aɪ ˌrɛkəˈmɛnd ðɪs naɪnˈtiːn ˈsɛvənti faɪv bɑːz ˌɑːrmənˈjæk/",
+      "department": "Food & Beverage",
+      "context": "Advising a connoisseur in the private cigar terrace.",
+      "difficulty": "Advanced",
+      "audioTip": "Refined, measured tempo with confident handling of French spirit nomenclature."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-10-1",
+      "title": "The Rare Cask Whiskey Consultation & Speakeasy Customization",
+      "department": "Food & Beverage",
+      "difficulty": "Ultra-Luxury Bespoke",
+      "guestName": "Lord Montgomery Finch",
+      "guestTitle": "Private Collector & Chairman",
+      "guestPersona": "World traveler and whiskey collector, seeks an unlisted, rare cask experience after a long international flight.",
+      "initialMood": "Contemplative, unimpressed by mainstream cocktail menus, values deep spirit provenance.",
+      "situationContext": "Lord Finch sits at the private salon bar at 10:30 PM, requesting an unlisted single malt or tailored digestif that isn't on the standard printed menu.",
+      "guestInitialMessage": "Good evening, Mixologist. The printed menu seems standard. Do you have anything truly exceptional from a private cask or rare reserve tonight?",
+      "learningObjectives": [
+        "Acknowledge his refined palate with quiet humility.",
+        "Present the private reserve collection (e.g. 25-Year Mizunara oak finish or rare single-barrel bourbon).",
+        "Describe the tasting notes (peat, honeyed figs, sandalwood) and offer bespoke ice carving service."
+      ],
+      "recommendedVocabulary": [
+        "Private reserve cellar",
+        "Mizunara Japanese oak cask",
+        "Hand-carved crystal ice sphere",
+        "Notes of sandalwood and dried stone fruit"
+      ]
+    }
+  ],
+  "titleFr": "Mixologie Créative, Cognac & Sommelier de Cigare",
+  "titleVi": "Pha Chế Speakeasy, Rượu Cognac & Xì Gà Thượng Hạng",
+  "subtitleFr": "Cocktails sur mesure, distillation centenaire et rituels d'allumage au cèdre",
+  "subtitleVi": "Pha chế sáng tạo, thẩm rượu mạnh lâu năm và nghi thức châm xì gà bằng gỗ tuyết tùng",
+  "descriptionFr": "Perfectionnez l'hospitalité nocturne dans l'ambiance feutrée d'un bar à cocktails d'exception et d'un salon de dégustation de cigares. Maîtrisez le lexique des spiritueux rares, la coupe à la guillotine et l'allumage cérémonial.",
+  "descriptionVi": "Hoàn thiện nghệ thuật tiếp đón trong không gian ấm cúng của quán bar speakeasy và phòng xì gà cao cấp. Nắm vững từ vựng các dòng rượu mạnh quý hiếm, kỹ thuật cắt xì gà bằng dao guillotine và nghệ thuật châm lửa bằng đóm tuyết tùng.",
+  "objectivesFr": [
+    "Créer un cocktail signature sur mesure selon le profil aromatique préféré du convive.",
+    "Décrire la complexité des Cognacs d'exception et whiskies single malt tourbés.",
+    "Exécuter le rituel de présentation et d'allumage d'un cigare cubain à la feuille de cèdre.",
+    "Gérer l'ambiance nocturne avec courtoisie et discrétion."
+  ],
+  "objectivesVi": [
+    "Sáng tạo ly cocktail mang dấu ấn riêng dựa trên khẩu vị và hương thơm yêu thích của khách.",
+    "Thuyết minh độ sâu lắng của các dòng Cognac trăm năm và whisky mạch nha đơn cất đậm vị khói than bùn.",
+    "Thực hiện chuẩn xác nghi thức cắt và châm xì gà Cuba bằng thanh đóm gỗ tuyết tùng Tây Ban Nha.",
+    "Duy trì không gian trò chuyện ấm cúng, riêng tư và kiểm soát nồng độ cồn một cách nhã nhặn."
+  ]
+}

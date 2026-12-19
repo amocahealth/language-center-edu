@@ -1,0 +1,132 @@
+{
+  "id": "module-3-food-and-beverage",
+  "number": 3,
+  "title": "Fine Dining, Sommellerie & Table Etiquette",
+  "subtitle": "Wine service artistry, nuanced allergen discretion, and synchronized banqueting",
+  "department": "Food & Beverage",
+  "contactHours": 3,
+  "iconName": "UtensilsCrossed",
+  "taxonomy": {
+    "division": "Food & Beverage Division",
+    "competencyLevel": "Essential 5-Star",
+    "skills": [
+      "Sommellerie Protocol",
+      "Allergen Discretion",
+      "Sensory Descriptors",
+      "Table Decorum"
+    ],
+    "forbesStandards": [
+      "FS-01",
+      "FS-02",
+      "FS-04"
+    ],
+    "tags": [
+      "Dining",
+      "Wine",
+      "Sommelier",
+      "Degustation"
+    ]
+  },
+  "description": "Cultivate the verbal grace of a Master Sommelier and Head Waiter. Master vintage descriptors, subtle dietary allergen inquiries, synchronized cover placements, and diplomatic dispute resolution at the table.",
+  "objectives": [
+    "Present wine vintages with authentic sensory vocabulary (terroir, minerality, bouquet, velvety tannins).",
+    "Inquire about severe dietary restrictions and allergies with utmost discretion.",
+    "Handle wine corkage disputes and temperature critiques with diplomatic humility.",
+    "Describe complex multi-course tasting menus with culinary poetry."
+  ],
+  "vocabulary": [
+    {
+      "id": "v3-1",
+      "luxuryPhrase": "Allow me to present this 2015 Domaine de la Romanée-Conti, boasting flinty minerality and notes of wild briar rose.",
+      "casualToAvoid": "Here's the red wine you asked for; it tastes like fruit.",
+      "phoneticIpa": "/əˈlaʊ miː tuː prɪˈzɛnt ðɪs tuː ˈθaʊzənd ˈfɪfˈtiːn doʊˈmɛn/",
+      "department": "Food & Beverage",
+      "contextUsage": "Formal wine presentation at table side.",
+      "explanation": "Respects the cultural prestige and historical heritage of rare vintages.",
+      "luxuryPhraseFr": "Permettez-moi de vous faire découvrir ce millésime 2015 du Domaine de la Romanée-Conti, doté d'une minéralité saline et de délicats arômes de rose sauvage.",
+      "luxuryPhraseVi": "Xin phép được giới thiệu đến Ngài niên vụ 2015 của Domaine de la Romanée-Conti, mang vị khoáng sâu lắng và hương hoa hồng dại thanh tao.",
+      "casualToAvoidFr": "Voilà le vin rouge que vous avez demandé, il a un goût de fruits.",
+      "casualToAvoidVi": "Đây là chai rượu vang đỏ anh gọi, uống thơm mùi trái cây lắm.",
+      "phoneticIpaFr": "/pɛʁ.mɛ.te mwa də vu fɛʁ de.ku.vʁiʁ sə mi.le.zim də la ʁɔ.ma.ne kɔ̃.ti/",
+      "explanationFr": "Rend hommage au patrimoine viticole et à la noblesse des grands terroirs.",
+      "explanationVi": "Tôn vinh giá trị văn hóa và chiều sâu lịch sử của những niên vụ vang huyền thoại."
+    },
+    {
+      "id": "v3-2",
+      "luxuryPhrase": "May I discreetly confirm whether any esteemed guests honor specific dietary or allergen preferences?",
+      "casualToAvoid": "Anyone here allergic to anything?",
+      "phoneticIpa": "/meɪ aɪ dɪˈskriːtli kənˈfɜːrm ˈwɛðər ˈɛni ɪˈstiːmd ɡɛsts/",
+      "department": "Food & Beverage",
+      "contextUsage": "Initial table greeting before bread and amuse-bouche service.",
+      "explanation": "Transforms a medical safety question into a gracious, non-stigmatizing inquiry.",
+      "luxuryPhraseFr": "Puis-je m'assurer discrètement si l'un de nos convives honore un régime spécifique ou une vigilance allergène ?",
+      "luxuryPhraseVi": "Tôi có thể xin phép hỏi tế nhị liệu trong bàn tiệc có vị khách nào cần lưu ý đặc biệt về dị ứng hoặc chế độ ăn kiêng không?",
+      "casualToAvoidFr": "Y a quelqu'un qui a des allergies ici ?",
+      "casualToAvoidVi": "Ở đây có ai bị dị ứng món gì không?",
+      "phoneticIpaFr": "/pɥi.ʒə m‿a.sy.ʁe dis.kʁɛt.mɑ̃ si l‿œ̃ də no kɔ̃.viv ɔ.nɔʁ œ̃ ʁe.ʒim spe.si.fik/",
+      "explanationFr": "Transforme une question médicale impérative en une sollicitude bienveillante et protectrice.",
+      "explanationVi": "Biến câu hỏi an toàn thực phẩm thành sự quan tâm chu đáo, sang trọng và không gây ái ngại."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-3-1",
+      "title": "Vintage Wine Presentation",
+      "targetPhrase": "This 2012 Premier Grand Cru Classé from Pauillac exhibits cedar pencil shavings, cassis, and remarkably velvety tannins.",
+      "phoneticIpa": "/ðɪs ˈprɛmˌjɛr ɡrænd kruː klæˈseɪ frɒm poʊˈjæk ɪɡˈzɪbɪts ˈsiːdər ˈpɛnsəl ˈʃeɪvɪŋz/",
+      "department": "Food & Beverage",
+      "context": "Sommelier decanting guidance for a discerning wine collector.",
+      "difficulty": "Advanced",
+      "audioTip": "Measured, reverent pace with slight pause before describing key aromatic notes.",
+      "titleFr": "Présentation d'un Premier Grand Cru",
+      "titleVi": "Thuyết Minh Rượu Vang Thượng Hạng",
+      "targetPhraseFr": "Ce Premier Grand Cru Classé de Pauillac 2012 dévoile des nuances de boîte à cigares, de cassis mûr et des tanins d'une remarquable soyeuseté.",
+      "phoneticIpaFr": "/sə pʁə.mje ɡʁɑ̃ kʁy kla.se də po.jak de.vwal de nɥɑ̃s də bwat a si.ɡaʁ de ka.sis/",
+      "audioTipFr": "Pause délibérée avant l'énoncé de chaque note aromatique pour laisser imaginer le bouquet.",
+      "audioTipVi": "Ngắt nhịp nhẹ nhàng trước mỗi tầng hương thơm để khơi gợi trí tưởng tượng của thực khách."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-3-1",
+      "title": "The Rare Vintage Corkage Dispute & Delicate Palate",
+      "department": "Food & Beverage",
+      "difficulty": "Standard VIP",
+      "guestName": "Baroness Helene Von Bulow",
+      "guestTitle": "International Oenologist & Hotel Patron",
+      "guestPersona": "Highly discerning, unimpressed by bluster, suspects her $1,800 bottle of Bordeaux is slightly corked.",
+      "initialMood": "Skeptical and demanding an immediate, ungrudging resolution.",
+      "situationContext": "Baroness Von Bulow has ordered an expensive vintage red wine. Upon tasting the initial pour, she pauses and looks disapprovingly at the Head Sommelier.",
+      "guestInitialMessage": "Sommelier, I suspect this 2010 Margaux is somewhat flawed. The bouquet lacks vibrancy and carries a faint damp cardboard aroma. Would you care to verify this?",
+      "learningObjectives": [
+        "Never argue or dispute the patron's palate.",
+        "Inspect the cork and pour a tasting thimble with quiet dignity.",
+        "Immediately propose bringing a fresh bottle from the cellar or an alternative premier cru."
+      ],
+      "recommendedVocabulary": [
+        "Your palate is impeccable",
+        "Allow me to open a second bottle immediately",
+        "Cellared under optimal hygrometry",
+        "With our sincere apologies"
+      ]
+    }
+  ],
+  "titleFr": "Haute Gastronomie, Sommellerie & Art de la Table",
+  "titleVi": "Ẩm Thực Michelin & Nghi Thức Rượu Vang",
+  "subtitleFr": "Service du vin raffiné, vigilance discrète des allergènes et ballet synchronisé",
+  "subtitleVi": "Nghệ thuật phục vụ vang, tinh tế kiểm tra dị ứng và ra món đồng bộ chuẩn 5 sao",
+  "descriptionFr": "Incarnez la prestance d'un Maître d'hôtel et Sommelier d'excellence. Maîtrisez le lexique des grands crus, le recueil prévenant des intolérances et la synchronisation impeccable des assiettes.",
+  "descriptionVi": "Hóa thân vào phong thái thanh lịch của Bậc thầy Sommelier và Trưởng bộ phận Bàn tiệc. Làm chủ thuật ngữ vang cổ điển, cách hỏi dị ứng nhã nhặn và kỹ thuật ra món đồng bộ.",
+  "objectivesFr": [
+    "Présenter les millésimes avec un vocabulaire sensoriel d'exception (terroir, minéralité, tanins soyeux).",
+    "S'enquérir des allergies alimentaires avec un tact et une discrétion absolus.",
+    "Gérer les réclamations liées au vin avec une diplomatie irréprochable.",
+    "Décrire les menus dégustation comme une véritable promenade culinaire."
+  ],
+  "objectivesVi": [
+    "Giới thiệu các niên vụ rượu vang bằng từ ngữ cảm thụ tinh tế (khoáng đạt, hoa dại, tannin mượt như nhung).",
+    "Ghi nhận kiêng khem ăn uống và dị ứng thực phẩm với sự bảo mật và tế nhị cao nhất.",
+    "Xử lý khiếu nại nhiệt độ rượu hoặc nút chai bằng thái độ khiêm nhường chuẩn ngoại giao.",
+    "Thuyết minh thực đơn nếm thử nhiều món tựa như một câu chuyện nghệ thuật."
+  ]
+}

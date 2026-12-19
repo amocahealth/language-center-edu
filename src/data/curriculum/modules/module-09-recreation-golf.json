@@ -1,0 +1,133 @@
+{
+  "id": "module-9-recreation",
+  "number": 9,
+  "title": "Championship Golf & Marine Recreation Concierge",
+  "subtitle": "PGA links tee-time coordination, master caddie pairings, and private Seabob reef explorations",
+  "department": "Recreation & Golf",
+  "contactHours": 3,
+  "iconName": "Compass",
+  "taxonomy": {
+    "division": "Wellness & Recreation",
+    "competencyLevel": "Essential 5-Star",
+    "skills": [
+      "Course Agronomy & Stimp Descriptors",
+      "Master Caddie Assignment",
+      "Private Marine Charter Curation",
+      "Equipment Valeting"
+    ],
+    "forbesStandards": [
+      "FS-01",
+      "FS-02",
+      "FS-04"
+    ],
+    "tags": [
+      "Golf",
+      "PGA Links",
+      "Marine Sports",
+      "Seabob",
+      "Recreation"
+    ]
+  },
+  "description": "Deliver bespoke recreation for world-class athletes and leisure travelers. Master golf course conditions (Stimpmeter green speeds, coastal wind factors), assigning dedicated caddies, and organizing yacht charters and underwater Seabob adventures.",
+  "objectives": [
+    "Articulate course topography, Stimpmeter speeds, and weather dynamics with authority.",
+    "Pair guests with caddies whose expertise matches the player's handicap and style.",
+    "Coordinate luxury watersports (Seabob hydro-scooters, parasailing, private catamarans).",
+    "Ensure pristine equipment preparation (club cleaning, Titleist balls, chilled hydration)."
+  ],
+  "vocabulary": [
+    {
+      "id": "v9-1",
+      "luxuryPhrase": "The greens were rolled this morning and are currently running at a crisp 11.2 on the Stimpmeter.",
+      "casualToAvoid": "The grass is cut short and the greens are fast today.",
+      "phoneticIpa": "/ðə ɡriːnz wɜːr roʊld ðɪs ˈmɔːrnɪŋ ænd ɑːr ˈkɜːrəntli ˈrʌnɪŋ æt ɪˈlɛvən pɔɪnt tuː/",
+      "department": "Recreation & Golf",
+      "contextUsage": "Briefing discerning golfers on morning course conditions.",
+      "explanation": "Demonstrates technical agronomy knowledge revered by seasoned golfers.",
+      "luxuryPhraseFr": "Votre départ est confirmé pour neuf heures vingt sur le parcours de championnat, avec notre Master Caddie François qui vous assistera sur la lecture des greens.",
+      "luxuryPhraseVi": "Giờ phát bóng của Ngài đã được xác nhận lúc 9:20 trên sân vô địch, kèm Caddie trưởng François hỗ trợ đọc hướng dốc mặt green.",
+      "casualToAvoidFr": "Vous jouez au golf à neuf heures vingt, prenez vos clubs et allez-y.",
+      "casualToAvoidVi": "Anh đánh golf lúc 9h20 nhé, cầm gậy rồi ra sân.",
+      "phoneticIpaFr": "/vɔtʁ de.paʁ ɛ kɔ̃.fiʁ.me puʁ nœ.v‿œʁ vɛ̃ syʁ lə paʁ.kuʁ də ʃɑ̃.pjɔ.na/",
+      "explanationFr": "Valorise l'accompagnement technique haut de gamme par un professionnel émérite.",
+      "explanationVi": "Khẳng định dịch vụ hỗ trợ kỹ thuật đẳng cấp cao của đội ngũ caddie giàu kinh nghiệm."
+    },
+    {
+      "id": "v9-2",
+      "luxuryPhrase": "Your private catamaran charter includes a certified marine biologist and personalized Seabob hydro-scooters for coral exploration.",
+      "casualToAvoid": "The boat has snorkeling gear and sea scooters.",
+      "phoneticIpa": "/jɔːr ˈpraɪvɪt ˌkætəməˈræn ˈtʃɑːrtər ɪnˈkluːdz ə ˈsɜːrtɪfaɪd məˈriːn baɪˈɒlədʒɪst/",
+      "department": "Recreation & Golf",
+      "contextUsage": "Presenting luxury marine excursions.",
+      "explanation": "Elevates a boat trip into an educated, conservation-minded luxury adventure.",
+      "luxuryPhraseFr": "Notre catamaran privé de soixante pieds est paré à appareiller pour une croisière coucher de soleil vers les criques sauvages de l'archipel.",
+      "luxuryPhraseVi": "Du thuyền hai thân 60 feet của chúng tôi đã sẵn sàng nhổ neo cho chuyến du ngoạn hoàng hôn đến những vịnh biển nguyên sơ của quần đảo.",
+      "casualToAvoidFr": "Le bateau vous attend au port si vous voulez aller faire un tour en mer.",
+      "casualToAvoidVi": "Tàu đang đỗ ở bến đấy, nếu thích đi lượn biển thì ra nhé.",
+      "phoneticIpaFr": "/nɔtʁ ka.ta.ma.ʁɑ̃ pʁi.ve də swa.sɑ̃t pje ɛ pa.ʁe a a.pa.ʁɛ.je/",
+      "explanationFr": "Transforme une simple excursion en bateau en une aventure maritime élégante et exclusive.",
+      "explanationVi": "Nâng tầm chuyến đi thuyền thành một hành trình thám hiểm biển khơi lãng mạn và riêng tư."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-9-1",
+      "title": "PGA Course Briefing",
+      "targetPhrase": "Our signature cliffside 16th hole requires a delicate fade against the prevailing Pacific trade wind.",
+      "phoneticIpa": "/ˈaʊər ˈsɪɡnətʃər ˈklɪfsaɪd ˌsɪksˈtiːnθ hoʊl rɪˈkwaɪərz ə ˈdɛlɪkət feɪd/",
+      "department": "Recreation & Golf",
+      "context": "Advising a low-handicap golfer on signature course challenges.",
+      "difficulty": "Advanced",
+      "audioTip": "Confident, energetic cadence with crisp articulation of 'prevailing trade wind'.",
+      "titleFr": "Briefing Nautique & Conditions de Mer",
+      "titleVi": "Tóm Tắt Điều Kiện Hàng Hải Trước Chuyến Đi",
+      "targetPhraseFr": "La brise marine est idéale ce matin, établie à dix nœuds sous un ciel limpide. Le commandant a prévu une escale baignade dans les eaux turquoise du lagon.",
+      "phoneticIpaFr": "/la bʁiz ma.ʁin ɛ t‿i.de.al sə ma.tɛ̃ e.ta.bli a di nø su.z‿œ̃ sjɛl lɛ̃.pid/",
+      "audioTipFr": "Voix enthousiaste, fraîche et sereine inspirant la détente et l'aventure en toute sécurité.",
+      "audioTipVi": "Giọng nói hào hứng, tươi mới truyền cảm giác thư thái và an toàn trên biển."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-9-1",
+      "title": "Championship Links Tee-Time & Master Caddie Pairing",
+      "department": "Recreation & Golf",
+      "difficulty": "Standard VIP",
+      "guestName": "Marcus Vance",
+      "guestTitle": "Single-Handicap Golfer & Private Club Member",
+      "guestPersona": "Discerning golfer who expects championship-grade course conditions and expert caddie counsel.",
+      "initialMood": "Eager for sunrise golf, inspecting course readiness.",
+      "situationContext": "Mr. Vance visits the Pro-Shop seeking the earliest oceanfront tee-time and an experienced caddie who understands the coastal breaks.",
+      "guestInitialMessage": "Good morning. I'd like to book an 18-hole round tomorrow morning. What is the earliest tee-off available, and how are the greens running this week?",
+      "learningObjectives": [
+        "Present the 7:15 AM sunrise tee-off with enthusiasm.",
+        "Quote the Stimpmeter speed (11.2) and course agronomy.",
+        "Assign a master tour caddie tailored to his four handicap."
+      ],
+      "recommendedVocabulary": [
+        "Stimpmeter rating",
+        "Championship Ocean Links",
+        "Master Caddie Minh",
+        "GPS-equipped electric buggy"
+      ]
+    }
+  ],
+  "titleFr": "Golf de Championnat PGA & Loisirs Marins d'Exception",
+  "titleVi": "Sân Golf Đẳng Cấp & Hoạt Động Thể Thao Biển Siêu Sang",
+  "subtitleFr": "Organisation de tee-times exclusifs, régates en voilier et conciergerie sportive",
+  "subtitleVi": "Điều phối giờ phát bóng VIP, du thuyền buồm và dịch vụ thể thao chuyên nghiệp",
+  "descriptionFr": "Supervisez les loisirs d'élite des golfeurs exigeants et navigateurs passionnés. Maîtrisez le lexique technique du swing, les règlements de parcours sous licence PGA, l'affrètement de yachts et la sécurité en mer.",
+  "descriptionVi": "Điều phối các hoạt động giải trí thượng lưu dành cho các tay golf và người đam mê du thuyền. Thành thạo thuật ngữ kỹ thuật sân golf PGA, quy chế giải đấu, thuê du thuyền buồm và an toàn hàng hải.",
+  "objectivesFr": [
+    "Coordonner les départs sur le green (tee times) avec un caddie master bilingue dédié.",
+    "Conseiller les équipements de haute technologie selon l'indice de handicap de l'hôte.",
+    "Organiser des excursions nautiques privées avec skipper chevronné.",
+    "Gérer les imprévus météorologiques avec souplesse et courtoisie."
+  ],
+  "objectivesVi": [
+    "Sắp xếp giờ phát bóng (tee time) kèm Caddie Master chuyên nghiệp thông thạo ngoại ngữ.",
+    "Tư vấn gậy golf và trang thiết bị công nghệ cao phù hợp với Handicap của người chơi.",
+    "Tổ chức hải trình du thuyền buồm riêng tư có thuyền trưởng giàu kinh nghiệm chỉ huy.",
+    "Xử lý linh hoạt kế hoạch hoạt động khi thời tiết trên biển hoặc trên sân có biến động."
+  ]
+}

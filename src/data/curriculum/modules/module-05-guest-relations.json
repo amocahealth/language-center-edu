@@ -1,0 +1,131 @@
+{
+  "id": "module-5-service-recovery",
+  "number": 5,
+  "title": "5-Star Service Recovery & Crisis De-escalation",
+  "subtitle": "The L.A.S.T. recovery framework, emotional de-escalation, and non-defensive composure",
+  "department": "Guest Relations",
+  "contactHours": 3,
+  "iconName": "ShieldAlert",
+  "taxonomy": {
+    "division": "Guest Experience & Relations",
+    "competencyLevel": "Mastery Crisis & Recovery",
+    "skills": [
+      "L.A.S.T. Framework",
+      "Crisis De-escalation",
+      "Non-defensive Empathy",
+      "Compensatory Generosity"
+    ],
+    "forbesStandards": [
+      "FS-03",
+      "FS-04"
+    ],
+    "tags": [
+      "Service Recovery",
+      "Crisis",
+      "De-escalation",
+      "Guest Relations"
+    ]
+  },
+  "description": "Master high-stakes conflict resolution when million-dollar guest expectations are fractured. Learn the L.A.S.T. methodology (Listen, Apologize, Solve, Thank), banishing defensive excuses and turning furious VIPs into lifelong hotel ambassadors.",
+  "objectives": [
+    "Apply the L.A.S.T. framework with emotional maturity and unshakeable poise.",
+    "Eliminate defensive triggers ('That's not my department', 'According to our policy', 'We are understaffed').",
+    "Offer immediate, proportionate, and generous restitution without consulting multiple managers.",
+    "Follow through with handwritten calligraphy notes and personalized restorative amenities."
+  ],
+  "vocabulary": [
+    {
+      "id": "v5-1",
+      "luxuryPhrase": "I completely understand your frustration, Mr. Blackwood, and you have my personal, unconditional apology.",
+      "casualToAvoid": "Sorry about that, but the computer system crashed earlier.",
+      "phoneticIpa": "/aɪ kəmˈpliːtli ˌʌndərˈstænd jɔːr frʌsˈtreɪʃən/",
+      "department": "Guest Relations",
+      "contextUsage": "Initial de-escalation response to an enraged VIP guest.",
+      "explanation": "Takes complete institutional ownership without deflecting blame onto inanimate systems or junior staff.",
+      "luxuryPhraseFr": "Je prends personnellement la responsabilité de cette situation inacceptable et veille à sa résolution immédiate.",
+      "luxuryPhraseVi": "Tôi xin nhận lãnh trách nhiệm cá nhân đối với sự bất tiện này và sẽ trực tiếp xử lý ngay lập tức.",
+      "casualToAvoidFr": "Ce n'est pas de ma faute, c'est l'équipe de maintenance qui est en retard.",
+      "casualToAvoidVi": "Cái này không phải lỗi của em, tại bên kỹ thuật làm chậm đấy ạ.",
+      "phoneticIpaFr": "/ʒə pʁɑ̃ pɛʁ.sɔ.nɛl.mɑ̃ la ʁɛs.pɔ̃.sa.bi.li.te də sɛt si.tɥa.sjɔ̃/",
+      "explanationFr": "Prendre possession du problème stoppe net l'escalade de la colère et inspire le respect.",
+      "explanationVi": "Nhận lãnh trách nhiệm cá nhân dập tắt cơn giận dữ và tạo dựng sự tín nhiệm vững chắc."
+    },
+    {
+      "id": "v5-2",
+      "luxuryPhrase": "Allow me to personally oversee your transfer to our Presidential Penthouse while your luggage is seamlessly relocated.",
+      "casualToAvoid": "We can move you to another room if you want.",
+      "phoneticIpa": "/əˈlaʊ miː tuː ˈpɜːrsənəli ˌoʊvərˈsiː jɔːr ˈtrænsfɜːr/",
+      "department": "Guest Relations",
+      "contextUsage": "Executing immediate tangible restitution.",
+      "explanation": "Presents a massive upgrade as a swift restorative gesture rather than a reluctant concession.",
+      "luxuryPhraseFr": "Veuillez nous accorder le privilège de vous installer dans notre Suite Panoramique pendant que nous rétablissons le confort parfait de votre chambre.",
+      "luxuryPhraseVi": "Kính xin Ngài cho phép chúng tôi được mời Ngài sang Suite Toàn Cảnh trong khi hoàn thiện lại căn phòng cho Ngài.",
+      "casualToAvoidFr": "On peut vous changer de chambre si vous voulez faire vos valises.",
+      "casualToAvoidVi": "Nếu muốn đổi phòng thì anh tự thu dọn hành lý rồi chuyển qua nhé.",
+      "phoneticIpaFr": "/vœ.je nu.z‿a.kɔʁ.de lə pʁi.vi.lɛʒ də vu.z‿ɛ̃s.ta.le dɑ̃ nɔtʁ sɥit/",
+      "explanationFr": "Propose une solution valorisante qui transforme une contrariété en une expérience supérieure.",
+      "explanationVi": "Chủ động đề xuất phương án nâng cấp vượt trội, biến phiền lòng thành trải nghiệm bất ngờ."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-5-1",
+      "title": "Service Recovery Composure",
+      "targetPhrase": "Please accept our sincere apologies for this unacceptable oversight; I will personally handle this matter until it is resolved to your absolute satisfaction.",
+      "phoneticIpa": "/pliːz ækˈsɛpt ˈaʊər sɪnˈsɪər əˈpɒlədʒiz fɔːr ðɪs ˌʌnəkˈsɛptəbəl ˈoʊvərˌsaɪt/",
+      "department": "Guest Relations",
+      "context": "Apologizing for a missed wake-up call or room allocation error.",
+      "difficulty": "Mastery",
+      "audioTip": "Low pitch, steady cadence, no rising intonation at the end of sentences.",
+      "titleFr": "Désescalade et Excuse Institutionnelle",
+      "titleVi": "Hạ Nhiệt Căng Thẳng & Lời Xin Lỗi Trang Trọng",
+      "targetPhraseFr": "Je mesure pleinement votre déception légitime, Monsieur le Ministre. Je me consacre exclusivement à rétablir la situation dans l'heure.",
+      "phoneticIpaFr": "/ʒə mə.zyʁ plɛn.mɑ̃ vɔtʁ de.sɛp.sjɔ̃ le.ʒi.tim mə.sjø lə mi.nistʁ/",
+      "audioTipFr": "Ton solennel, contact visuel franc et empathique, sans hâte défensive.",
+      "audioTipVi": "Giọng điệu chân thành, mắt nhìn thẳng thấu cảm, không thanh minh bao biện."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-5-1",
+      "title": "The Penthouse AC Failure & Unforgivable Disruption",
+      "department": "Guest Relations",
+      "difficulty": "High Stakes Recovery",
+      "guestName": "Mr. Arthur Blackwood",
+      "guestTitle": "Senior Managing Director & Chairman",
+      "guestPersona": "Furious, exhausted, paying $4,500/night for the Penthouse, only to discover the climate control failed at 80°F during the night.",
+      "initialMood": "Infuriated, threatening to cancel corporate group contracts.",
+      "situationContext": "Mr. Blackwood storms down to the Manager on Duty desk at 7:30 AM demanding to speak with the General Manager immediately.",
+      "guestInitialMessage": "This is entirely unacceptable! I pay four thousand dollars a night for a suite that resembles a sauna. I didn't sleep a wink before my board meeting. Is this how you treat your most loyal guests?!",
+      "learningObjectives": [
+        "Absorb his anger without interrupting or offering technical excuses.",
+        "Acknowledge the catastrophic impact on his sleep and board meeting.",
+        "Deliver an unconditional apology and instant dramatic upgrade with complete billing forgiveness."
+      ],
+      "recommendedVocabulary": [
+        "You are entirely justified in your anger",
+        "This falls inexcusably short of our standards",
+        "Tonight's stay will naturally be hosted with our compliments",
+        "Allow me to personally escort you"
+      ]
+    }
+  ],
+  "titleFr": "Récupération de Service & Gestion des Crises",
+  "titleVi": "Xử Lý Sự Cố Khách Thượng Lưu & Phục Hồi Dịch Vụ",
+  "subtitleFr": "Méthode L.A.S.T., désescalade diplomatique et rédemption d'excellence",
+  "subtitleVi": "Phương pháp L.A.S.T., hạ nhiệt căng thẳng bằng ngoại giao và biến sự cố thành cơ hội",
+  "descriptionFr": "Transformez les défaillances inattendues en triomphes de fidélisation. Maîtrisez la posture d'écoute empathique, la prise de responsabilité personnelle sans justification défensive et l'art de compenser magnifiquement.",
+  "descriptionVi": "Biến những thiếu sót ngoài ý muốn thành cơ hội thắt chặt lòng trung thành của khách. Làm chủ kỹ năng lắng nghe thấu cảm, nhận trách nhiệm cá nhân không thoái thác và bồi hoàn tinh tế.",
+  "objectivesFr": [
+    "Appliquer avec sang-froid la méthodologie L.A.S.T (Listen, Apologize, Solve, Thank).",
+    "Assumer la responsabilité pleine et entière au nom de la direction sans jamais blâmer autrui.",
+    "Désamorcer la frustration des hôtes avec des compensations personnalisées immédiates.",
+    "Rétablir une relation de confiance encore plus solide après un incident."
+  ],
+  "objectivesVi": [
+    "Thực hiện chuẩn mực phương pháp L.A.S.T (Lắng nghe, Xin lỗi, Giải quyết, Cảm ơn).",
+    "Nhận trách nhiệm cá nhân đại diện khách sạn mà không bao giờ đổ lỗi cho bộ phận khác.",
+    "Xoa dịu sự khó chịu bằng giải pháp khắc phục ngay tức thì và bồi hoàn xứng tầm.",
+    "Tái thiết lập niềm tin vững chắc của khách hàng VIP sau khi sự cố được tháo gỡ."
+  ]
+}

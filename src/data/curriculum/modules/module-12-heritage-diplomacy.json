@@ -1,0 +1,152 @@
+{
+  "id": "module-12-heritage-diplomacy",
+  "number": 12,
+  "title": "Estate Heritage, Fine Art Provenance & Dignitary Protocol",
+  "subtitle": "Architectural storytelling, private gallery walkthroughs, and state gift exchange etiquette",
+  "department": "Guest Relations",
+  "contactHours": 3,
+  "iconName": "Landmark",
+  "taxonomy": {
+    "division": "Commercial & Diplomatic MICE",
+    "competencyLevel": "Advanced Diplomacy",
+    "skills": [
+      "Art Provenance Narrative",
+      "Architectural Heritage Storytelling",
+      "Diplomatic Gift Exchange",
+      "VIP Protocol Precedence"
+    ],
+    "forbesStandards": [
+      "FS-01",
+      "FS-03",
+      "FS-04"
+    ],
+    "tags": [
+      "Heritage",
+      "Art History",
+      "Diplomacy",
+      "State Protocol",
+      "Architecture"
+    ]
+  },
+  "description": "Cultivate the intellectual depth of an estate historian and diplomatic protocol officer. Learn to articulate the architecture and museum-grade art provenance of heritage estates, conduct private gallery tours for visiting dignitaries, and execute ceremonial state gift exchanges with flawless cultural deference.",
+  "objectives": [
+    "Narrate the architectural heritage and historical conservation of the property with eloquence.",
+    "Present museum-grade art collections and antique tapestries with scholarly provenance.",
+    "Execute bilateral state gift presentations respecting cross-cultural traditions (both-handed presentation, formal bows).",
+    "Maintain strict adherence to international diplomatic precedence and dignitary title usage."
+  ],
+  "vocabulary": [
+    {
+      "id": "v12-1",
+      "luxuryPhrase": "Allow me the honor of presenting this authentic 18th-century Aubusson tapestry, restored by Master conservators from the Louvre.",
+      "casualToAvoid": "Here's an old wall carpet from France that was fixed up.",
+      "phoneticIpa": "/əˈlaʊ miː ðə ˈɒnər ɒv prɪˈzɛntɪŋ ðɪs ɔːˈθɛntɪk eɪˈtiːnθ ˈsɛntʃəri oʊbjuːˈsɒ̃ ˈtæpɪstri/",
+      "department": "Guest Relations",
+      "contextUsage": "Conducting a private art tour through the heritage salon.",
+      "explanation": "Enriches the guest's intellectual appreciation through verified museum pedigree and historical prestige.",
+      "luxuryPhraseFr": "Votre Excellence, permettez-moi de vous présenter cette tapisserie des Gobelins tissée sous Louis XIV, commandée pour commémorer le Traité de paix de 1684.",
+      "luxuryPhraseVi": "Kính thưa Ngài Đại sứ, xin phép được giới thiệu đến Ngài tấm thảm dệt xưởng Gobelins từ thời Vua Louis XIV, được dệt để kỷ niệm Hiệp ước hòa bình năm 1684.",
+      "casualToAvoidFr": "Voilà un vieux tapis accroché au mur qui a beaucoup de valeur.",
+      "casualToAvoidVi": "Đây là tấm thảm cũ treo tường có giá trị lắm đó.",
+      "phoneticIpaFr": "/vɔ.tʁ‿ɛk.sɛ.lɑ̃s pɛʁ.mɛ.te mwa də vu pʁe.zɑ̃.te sɛt ta.pi.sʁi de ɡɔ.blɛ̃/",
+      "explanationFr": "Situe l'œuvre dans sa grandeur historique et rend hommage à l'érudition du diplomate.",
+      "explanationVi": "Đặt tác phẩm vào chiều sâu lịch sử trang trọng, tôn vinh tầm hiểu biết của nhà ngoại giao."
+    },
+    {
+      "id": "v12-2",
+      "luxuryPhrase": "On behalf of our General Manager, it is our deep privilege to present this token of esteemed goodwill to Your Excellency.",
+      "casualToAvoid": "Here is a souvenir gift from the hotel for you.",
+      "phoneticIpa": "/ɒn bɪˈhɑːf ɒv ˈaʊər ˈdʒɛnərəl ˈmænɪdʒər ɪt ɪz ˈaʊər diːp ˈprɪvəlɪdʒ tuː prɪˈzɛnt/",
+      "department": "Guest Relations",
+      "contextUsage": "Ceremonial diplomatic gift exchange with visiting ministers or ambassadors.",
+      "explanation": "Conveys official diplomatic protocol and respect for state office.",
+      "luxuryPhraseFr": "Au nom de notre Conseil d'Administration et de notre Direction Générale, daignez accepter cette monographie d'archives reliée à la main comme témoignage de notre haute estime.",
+      "luxuryPhraseVi": "Thay mặt Hội đồng Quản trị và Ban Tổng Giám đốc, kính xin Ngài nhận cuốn chuyên khảo lưu trữ đóng bìa da thủ công này như một minh chứng cho lòng kính trọng sâu sắc của chúng tôi.",
+      "casualToAvoidFr": "Prenez ce livre souvenir avant de partir.",
+      "casualToAvoidVi": "Cầm cuốn sách kỷ niệm này trước khi về nhé.",
+      "phoneticIpaFr": "/o nɔ̃ də nɔtʁ kɔ̃.sɛj d‿ad.mi.nis.tʁa.sjɔ̃ dɛ.ɲe ak.sɛp.te sɛt mɔ.nɔ.ɡʁa.fi/",
+      "explanationFr": "Le don cérémoniel offert à deux mains scelle des relations institutionnelles pérennes.",
+      "explanationVi": "Nghi thức trao quà bằng hai tay trang trọng khẳng định sự gắn kết ngoại giao bền vững."
+    },
+    {
+      "id": "v12-3",
+      "luxuryPhrase": "Our colonnade dates to 1898, built with hand-chiseled Carrera marble and vaulted Florentine ceilings.",
+      "casualToAvoid": "The hallway was built a long time ago with Italian marble.",
+      "phoneticIpa": "/ˈaʊər ˌkɒləˈneɪd deɪts tuː eɪˈtiːn ˈnaɪnti eɪt bɪlt wɪð hænd ˈtʃɪzəld kəˈrɑːrə ˈmɑːrbəl/",
+      "department": "Guest Relations",
+      "contextUsage": "Escorting architecture enthusiasts or historical delegations.",
+      "explanation": "Transforms a hotel walkway into a living monument of artisanal craftsmanship."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-12-1",
+      "title": "Fine Art Provenance Narrative",
+      "targetPhrase": "This oil on canvas is an authentic work by Impressionist master Camille Pissarro, on perpetual loan from the National Gallery.",
+      "phoneticIpa": "/ðɪs ɔɪl ɒn ˈkænvəs ɪz æn ɔːˈθɛntɪk wɜːrk baɪ ɪmˈprɛʃənɪst ˈmæstər kæˈmiːl pɪˈsɑːroʊ/",
+      "department": "Guest Relations",
+      "context": "Private salon curation for art collectors.",
+      "difficulty": "Advanced",
+      "audioTip": "Cultured, measured cadence with refined pronunciation of French artist names.",
+      "titleFr": "Allocution d'Accueil d'une Délégation Étrangère",
+      "titleVi": "Diễn Ngôn Chào Đón Phái Đoàn Ngoại Giao",
+      "targetPhraseFr": "C'est un insigne honneur pour notre institution de recevoir votre illustre délégation au sein de ce salon classé monument historique de la République.",
+      "phoneticIpaFr": "/sɛ t‿œ̃ n‿ɛ̃.siɲ ɔ.nœʁ puʁ nɔtʁ ɛ̃s.ti.ty.sjɔ̃ də ʁə.sə.vwaʁ vɔtʁ i.lystʁ de.le.ɡa.sjɔ̃/",
+      "audioTipFr": "Voix solennelle, chaleureuse et mesurée, marquant avec dignité l'amitié entre les nations.",
+      "audioTipVi": "Giọng điệu trang nghiêm, nồng hậu và chuẩn mực thể hiện tình hữu nghị quốc tế cao quý."
+    },
+    {
+      "id": "drill-12-2",
+      "title": "Diplomatic Title Protocol",
+      "targetPhrase": "Your Excellency, it is an institutional privilege to host your bilateral delegation in our Grand Diplomatic Salon.",
+      "phoneticIpa": "/jɔːr ˈɛksələnsi ɪt ɪz æn ˌɪnstɪˈtjuːʃənəl ˈprɪvəlɪdʒ tuː hoʊst jɔːr baɪˈlætərəl ˌdɛlɪˈɡeɪʃən/",
+      "department": "Guest Relations",
+      "context": "Formal reception of an Ambassador or Minister of Foreign Affairs.",
+      "difficulty": "Mastery",
+      "audioTip": "Authoritative, dignified, and deferential vocal tone."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-12-1",
+      "title": "The Bilateral Delegation Art Tour & Protocol Precedence",
+      "department": "Guest Relations",
+      "difficulty": "Advanced Diplomacy",
+      "guestName": "Ambassador Jean-Luc De La Tour",
+      "guestTitle": "Plenipotentiary Envoy & Cultural Commissioner",
+      "guestPersona": "Refined diplomat, art scholar, attentive to bilateral protocol and historical accuracy.",
+      "initialMood": "Formal, assessing the cultural depth and diplomatic dignity of the institution.",
+      "situationContext": "Ambassador De La Tour has 30 minutes before his bilateral summit to inspect the Heritage Salon and receive the hotel's ceremonial commemorative gift.",
+      "guestInitialMessage": "Good morning. I understand this estate was once an official diplomatic residence in the early twentieth century. Does any of the original art and treaty documentation remain on display?",
+      "learningObjectives": [
+        "Acknowledge his diplomatic rank with proper title ('Your Excellency').",
+        "Explain the historical significance of the 1904 Treaty Room and original oil archives.",
+        "Present the hand-bound calligraphy commemorative book with both hands."
+      ],
+      "recommendedVocabulary": [
+        "Your Excellency",
+        "Original archive treaty documents",
+        "Aubusson tapestry restoration",
+        "Token of institutional esteem"
+      ]
+    }
+  ],
+  "titleFr": "Patrimoine Historique, Œuvres d'Art & Protocole Diplomatique",
+  "titleVi": "Thuyết Minh Di Sản Lịch Sử, Nghệ Thuật & Ngoại Giao Văn Hóa",
+  "subtitleFr": "Visites privées d'ateliers, provenance des chefs-d'œuvre et étiquette d'État",
+  "subtitleVi": "Tham quan bảo tàng kín, nguồn gốc kiệt tác nghệ thuật và nghi thức ngoại giao nhà nước",
+  "descriptionFr": "Guidez souverains, mécènes et érudits internationaux au cœur de l'histoire et des trésors artistiques. Maîtrisez le récit historique vérifié, la présentation des œuvres sous leur jour le plus fascinant et le rituel du don cérémoniel.",
+  "descriptionVi": "Dẫn dắt các nguyên thủ quốc gia, nhà sưu tập nghệ thuật và học giả khám phá các di sản văn hóa đỉnh cao. Thành thạo lời dẫn lịch sử được kiểm chứng, thuyết minh nguồn gốc cổ vật và nghi thức trao quà quốc giao.",
+  "objectivesFr": [
+    "Présenter l'histoire d'un domaine avec des repères chronologiques et stylistiques vérifiés.",
+    "S'adresser aux dignitaires selon leur rang (Votre Excellence, Votre Altesse, Monsieur le Ministre).",
+    "Conduire un échange de présents officiels à deux mains avec respect cérémoniel.",
+    "Partager l'anecdote historique avec érudition sans jamais verser dans la pédanterie."
+  ],
+  "objectivesVi": [
+    "Thuyết minh lịch sử dinh thự và tác phẩm nghệ thuật với cứ liệu thời gian và phong cách chuẩn xác.",
+    "Sử dụng danh xưng ngoại giao chuẩn xác theo thứ bậc quốc tế.",
+    "Thực hiện nghi thức trao tặng kỷ vật lưu niệm bằng cả hai tay với sự trang nghiêm.",
+    "Chia sẻ những câu chuyện lịch sử văn hóa một cách tinh tế, lôi cuốn và uyên bác."
+  ]
+}

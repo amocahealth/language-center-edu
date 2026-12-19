@@ -1,0 +1,147 @@
+{
+  "id": "module-2-concierge",
+  "number": 2,
+  "title": "Head Concierge & Haute Experiences",
+  "subtitle": "Curating impossible reservations, cultural access, and bespoke itineraries",
+  "department": "Concierge",
+  "contactHours": 3,
+  "iconName": "Compass",
+  "taxonomy": {
+    "division": "Guest Experience & Relations",
+    "competencyLevel": "Ultra-Luxury Bespoke",
+    "skills": [
+      "Haute Curation",
+      "Insider Access",
+      "Les Clefs d'Or Protocol",
+      "Sensory Description"
+    ],
+    "forbesStandards": [
+      "FS-02",
+      "FS-04"
+    ],
+    "tags": [
+      "Concierge",
+      "Michelin",
+      "Art",
+      "VIP Curation"
+    ]
+  },
+  "description": "Step into the shoes of a Les Clefs d'Or Concierge. Develop the linguistic finesse to orchestrate sold-out opera tickets, Michelin-starred Chef's table arrangements, and private gallery viewings without ever saying 'No'.",
+  "objectives": [
+    "Never say 'No' or 'That is impossible' to high-net-worth requests.",
+    "Formulate sophisticated alternative experiences when primary venues are fully booked.",
+    "Use evocative, sensory vocabulary to describe haute cuisine, rare vintages, and cultural landmarks.",
+    "Liaise seamlessly with private aviation, chauffeured limousines, and bespoke ateliers."
+  ],
+  "vocabulary": [
+    {
+      "id": "v2-1",
+      "luxuryPhrase": "Allow me the privilege of personally contacting the Maître d' to secure Chef Laurent's private mezzanine table.",
+      "casualToAvoid": "That restaurant is fully booked tonight; I can call them though.",
+      "phoneticIpa": "/əˈlaʊ miː ðə ˈprɪvəlɪdʒ ɒv ˈpɜːrsənəli ˈkɒntæktɪŋ ðə ˌmeɪtrə ˈdiː/",
+      "department": "Concierge",
+      "contextUsage": "Navigating tight restaurant bookings for esteemed patrons.",
+      "explanation": "Demonstrates insider influence and personal relationships rather than generic web bookings.",
+      "luxuryPhraseFr": "Permettez-moi le privilège de contacter personnellement le Maître d'hôtel pour vous réserver la table mezzanine du Chef Laurent.",
+      "luxuryPhraseVi": "Xin phép cho tôi được trực tiếp liên hệ Quản lý Nhà hàng để giữ cho Ngài bàn riêng gác lửng của Bếp trưởng Laurent.",
+      "casualToAvoidFr": "Le restaurant est complet ce soir, mais je peux essayer d'appeler.",
+      "casualToAvoidVi": "Nhà hàng đó tối nay hết bàn rồi, nhưng để tôi thử gọi xem sao.",
+      "phoneticIpaFr": "/pɛʁ.mɛ.te mwa lə pʁi.vi.lɛʒ də kɔ̃.tak.te pɛʁ.sɔ.nɛl.mɑ̃ lə mɛtʁ d‿o.tɛl/",
+      "explanationFr": "Démontre des relations privilégiées et une influence de Concierge plutôt qu'une simple réservation internet.",
+      "explanationVi": "Chứng minh mối quan hệ cá nhân nội bộ của Concierge thay vì chỉ đặt bàn đại trà trên mạng."
+    },
+    {
+      "id": "v2-2",
+      "luxuryPhrase": "We have taken the liberty of arranging private after-hours access to the Impressionist Gallery.",
+      "casualToAvoid": "The museum is closed, but you can go tomorrow morning.",
+      "phoneticIpa": "/wiː hæv ˈteɪkən ðə ˈlɪbərti ɒv əˈreɪndʒɪŋ ˈpraɪvɪt ˈæftər ˈaʊərz ˈæksɛs/",
+      "department": "Concierge",
+      "contextUsage": "Delivering an unrequested upgrade to an elite art collector.",
+      "explanation": "The phrase 'taken the liberty of' epitomizes proactive 5-star anticipatory service.",
+      "luxuryPhraseFr": "Nous avons pris la liberté d'organiser un accès privé nocturne à la Galerie des Impressionnistes.",
+      "luxuryPhraseVi": "Chúng tôi đã chủ động sắp xếp để Ngài có quyền tham quan riêng tư ngoài giờ tại Phòng trưng bày Trường phái Ấn tượng.",
+      "casualToAvoidFr": "Le musée est fermé, revenez plutôt demain matin.",
+      "casualToAvoidVi": "Bảo tàng đóng cửa rồi, sáng mai quay lại đi.",
+      "phoneticIpaFr": "/nu.z‿a.vɔ̃ pʁi la li.bɛʁ.te d‿ɔʁ.ɡa.ni.ze œ̃ n‿ak.sɛ pʁi.ve/",
+      "explanationFr": "La tournure 'prendre la liberté de' incarne le sommet du service anticipatoire 5 étoiles.",
+      "explanationVi": "Cụm từ 'chủ động thu xếp' biểu hiện đỉnh cao của dịch vụ đoán trước nhu cầu chưa nói."
+    },
+    {
+      "id": "v2-3",
+      "luxuryPhrase": "Your dedicated chauffeur, Thomas, will be awaiting your arrival at the private porte-cochère.",
+      "casualToAvoid": "The taxi driver is outside by the door.",
+      "phoneticIpa": "/jɔːr ˈdɛdɪkeɪtɪd ˈʃoʊfər ˈtɒməs wɪl biː əˈweɪtɪŋ/",
+      "department": "Concierge",
+      "contextUsage": "Directing guests to their luxury private transfer.",
+      "explanation": "Humanizes and elevates transportation into a personalized, seamless amenity.",
+      "luxuryPhraseFr": "Votre chauffeur dédié, Thomas, se tient à votre entière disposition à la porte cochère.",
+      "luxuryPhraseVi": "Tài xế riêng của Ngài, anh Thomas, đang túc trực phục vụ Ngài tại sảnh vòm đón xe.",
+      "casualToAvoidFr": "Le taxi vous attend dehors devant la porte.",
+      "casualToAvoidVi": "Xe taxi đang chờ bên ngoài cửa đó anh.",
+      "phoneticIpaFr": "/vɔtʁ ʃo.fœʁ de.dje tɔ.ma sə tjɛ̃ a vɔ.tʁ‿ɑ̃.tjɛʁ dis.po.zi.sjɔ̃/",
+      "explanationFr": "Humanise et élève le transport en une attention hautement soignée et sécurisante.",
+      "explanationVi": "Nâng tầm dịch vụ di chuyển thành một trải nghiệm cá nhân hóa sang trọng và an tâm."
+    }
+  ],
+  "pronunciationDrills": [
+    {
+      "id": "drill-2-1",
+      "title": "Haute Gastronomy Curation",
+      "targetPhrase": "Chef Antoine has prepared a bespoke seven-course degustation menu highlighting Périgord black truffles and line-caught Brittany sea bass.",
+      "phoneticIpa": "/ʃɛf ˈæntwɑːn hæz prɪˈpɛərd ə bɪˈspoʊk ˈsɛvən kɔːrs ˌdeɪɡəsˈteɪʃən ˈmɛnjuː/",
+      "department": "Concierge",
+      "context": "Explaining fine dining reservations to gastronomic connoisseurs.",
+      "difficulty": "Advanced",
+      "audioTip": "French culinary loan words pronounced with natural European lilt and crisp consonants.",
+      "titleFr": "Présentation Gastronomique Haute Couture",
+      "titleVi": "Thuyết Minh Ẩm Thực Tinh Hoa",
+      "targetPhraseFr": "Le Chef Antoine a élaboré un menu dégustation en sept séquences sublimant la truffe noire du Périgord et le bar de ligne de Bretagne.",
+      "phoneticIpaFr": "/lə ʃɛf ɑ̃.twan a e.la.bɔ.ʁe œ̃ mə.ny de.ɡys.ta.sjɔ̃ ɑ̃ sɛt se.kɑ̃s sy.bli.mɑ̃ la tʁyf nwaʁ/",
+      "audioTipFr": "Élocution posée, mise en valeur poétique des terroirs et des produits nobles.",
+      "audioTipVi": "Phát âm tròn vành rõ chữ, truyền cảm hứng về nguồn gốc thổ nhưỡng của nguyên liệu quý."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc-2-1",
+      "title": "The Sold-Out Michelin 3-Star Anniversary Request",
+      "department": "Concierge",
+      "difficulty": "Ultra-Luxury Bespoke",
+      "guestName": "Monsieur Julian Montgomery",
+      "guestTitle": "Private Equity Managing Partner",
+      "guestPersona": "Decisive, expects perfection, celebrating his 20th wedding anniversary tonight and forgot to reserve a table.",
+      "initialMood": "Anxious but commanding, seeking extraordinary solutions.",
+      "situationContext": "Monsieur Montgomery approaches the Concierge desk at 3:00 PM asking for a prime 8:00 PM table at the city's most exclusive 3-Star Michelin restaurant, L'Astrance.",
+      "guestInitialMessage": "Concierge, today is our twentieth wedding anniversary, and my wife has her heart set on dining at L'Astrance tonight. I understand it is virtually impossible, but I trust your team can accomplish this?",
+      "learningObjectives": [
+        "Eliminate negative phrasing like 'It is fully booked'.",
+        "Offer to leverage personal connections with the Chef or Sommelier.",
+        "Prepare an exquisite alternative such as an in-suite private dining experience with live cello accompaniment if needed."
+      ],
+      "recommendedVocabulary": [
+        "Leave this matter entirely in my hands",
+        "Chef's private alcove",
+        "Complimentary vintage champagne",
+        "A memorable milestone celebration"
+      ]
+    }
+  ],
+  "titleFr": "Chef Concierge & Expériences Sur Mesure",
+  "titleVi": "Tiền Sảnh VIP & Trải Nghiệm Thượng Lưu",
+  "subtitleFr": "Orchestration de réservations exclusives, accès privilégiés et itinéraires d'exception",
+  "subtitleVi": "Sắp xếp bàn tiệc độc quyền, mở cửa phòng tranh kín và lịch trình độc bản",
+  "descriptionFr": "Glissez-vous dans la peau d'un Concierge Les Clefs d'Or. Développez l'art linguistique d'obtenir des places d'opéra sold-out, des tables de chef étoilé et des visites privées de galeries sans jamais prononcer un 'Non'.",
+  "descriptionVi": "Hóa thân vào một Concierge mang huy hiệu chìa khóa vàng Les Clefs d'Or. Nắm bắt nghệ thuật ngôn từ để thu xếp vé nhà hát đã cháy vé, bàn riêng đầu bếp Michelin mà không bao giờ nói 'Không'.",
+  "objectivesFr": [
+    "Ne jamais prononcer 'Non' ou 'C'est impossible' face aux demandes des hôtes de prestige.",
+    "Proposer des alternatives encore plus séduisantes lorsque les établissements primaires sont complets.",
+    "Employer un vocabulaire évocateur et sensoriel pour décrire la gastronomie et le patrimoine.",
+    "Coordonner avec fluidité les transferts en limousine et l'aviation privée."
+  ],
+  "objectivesVi": [
+    "Tuyệt đối không nói 'Không' hay 'Hết chỗ' trước bất kỳ yêu cầu nào của khách hàng thượng lưu.",
+    "Đưa ra phương án thay thế xuất chúng hơn khi địa điểm ban đầu đã kín chỗ.",
+    "Sử dụng tính từ gợi cảm giác cao độ khi mô tả ẩm thực tinh hoa và di sản nghệ thuật.",
+    "Phối hợp nhịp nhàng với đội xe Chauffeur riêng và phòng chờ máy bay tư nhân."
+  ]
+}
